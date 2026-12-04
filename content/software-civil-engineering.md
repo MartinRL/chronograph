@@ -2,11 +2,14 @@
 title: "Software Civil Engineering"
 description: "From Craft to Discipline: Why Agentic AI Demands the Professionalization of Software Production"
 created: 2026-03-22
+updated: 2026-12-04
 ---
 
 # Software Civil Engineering
 
 ## From Craft to Discipline: Why Agentic AI Demands the Professionalization of Software Production
+
+*Updated 2026-12-04: the four specification layers of the original are now five models.*
 
 ---
 
@@ -14,7 +17,7 @@ created: 2026-03-22
 
 ---
 
-> **Thesis:** Agentic software engineering already works in craft environments, but it yields incremental gains, not transformational ones. The difference between a 10% productivity improvement and a 10× one lies in the same foundational elements that professionalized civil engineering: formal specification, material science, simulation, verification, and institutional accountability. Agentic AI is the forcing function that makes this professionalization economically inevitable, not merely desirable. Event Modeling, extended with experience, operational, and policy constraints, provides the specification language. The Decider pattern makes those specifications executable as pure functions. Event Sourcing grounds the model in an immutable, append-only record that extends verification, audit, and drift detection from design time into production. Operationalized through a Terraform-analogous lifecycle (Specify → Plan → Verify → Apply → Observe), this constitutes a viable path to industrial-grade outcomes. Crucially, this is not unprecedented: infrastructure provisioning has already undergone exactly this transformation, enabled by civil engineering itself.
+> **Thesis:** Agentic software engineering already works in craft environments, but it yields incremental gains, not transformational ones. The difference between a 10% productivity improvement and a 10× one lies in the same foundational elements that professionalized civil engineering: formal specification, material science, simulation, verification, and institutional accountability. Agentic AI is the forcing function that makes this professionalization economically inevitable, not merely desirable. Event Modeling, extended with models of experience, of the runtime, and of operations, and with policy rules that cut across all of them, provides the specification language. The Decider pattern makes those specifications executable as pure functions. Event Sourcing grounds the model in an immutable, append-only record that extends verification, audit, and drift detection from design time into production. Operationalized through a Terraform-analogous lifecycle (Specify → Plan → Verify → Apply → Observe), this constitutes a viable path to industrial-grade outcomes. Crucially, this is not unprecedented: infrastructure provisioning has already undergone exactly this transformation, enabled by civil engineering itself.
 
 ---
 
@@ -27,7 +30,7 @@ created: 2026-03-22
 - This transformation has precedent: **infrastructure provisioning** already moved from craft to engineering via Terraform's declarative lifecycle.
 - **Event Modeling** provides a specification language for product-level behavior that is both human-readable and machine-verifiable.
 - The **Decider pattern** makes Event Modeling specifications executable as pure functions, enabling simulation before implementation, just as structural analysis proves a design before construction.
-- A unified specification model (behavioral + experience + operational + policy layers), operationalized through a **Specify → Plan → Verify → Apply → Observe** lifecycle, extends the infrastructure paradigm to products.
+- A unified specification of five models (Event, Experience, Runtime, and Operations, with Policy cutting across all four), operationalized through a **Specify → Plan → Verify → Apply → Observe** lifecycle, extends the infrastructure paradigm to products.
 - This narrows the business-technical divide: the specification *becomes* the product.
 - Open gaps remain in professional licensure, formal education, and industry standards: institutional debt the profession has yet to repay.
 
@@ -169,12 +172,13 @@ This is the blueprint completeness check that civil engineering demands. In stru
 
 Event Modeling solves the *behavioral specification* problem. It provides the software equivalent of an architectural blueprint: a complete, readable, verifiable description of what the system does.
 
-But civil engineering blueprints are not the only specification artifact. They are supplemented by structural calculations, material specifications, and building code compliance documentation. Event Modeling, in isolation, specifies behavior but says nothing about:
+But civil engineering blueprints are not the only specification artifact. They are supplemented by structural calculations, material specifications, building code compliance documentation, and a regime for operating, inspecting, and maintaining the structure once it is in service. Event Modeling, in isolation, specifies behavior but says nothing about:
 
 - **Performance characteristics**: latency, throughput, scalability under load
-- **Operational requirements**: resilience, failover, resource budgets
+- **Resilience and budgets**: failover, recovery, tolerable data loss, resource and cost budgets
+- **Placement and substrate**: where the system runs, and how specific technology choices affect its behavior at scale
+- **Operations**: how tickets, incidents, and the standing work of improvement are handled once the system is live, by whom, and with what authority
 - **Security and compliance invariants**: encryption, access control, audit requirements
-- **Technical substrate properties**: how specific technology choices affect system behavior at scale
 - **Experience and habitability**: how users perceive, navigate, and interact with the system; accessibility; cognitive load; affordances and feedback
 
 These gaps must be filled for the engineering analogy to hold.
@@ -187,7 +191,7 @@ Terraform operates at the *infrastructure* level: it specifies resources, not be
 
 > "I want a scholarly publishing system where a publisher can submit an article, a compliance check verifies funder mandates automatically, and a dashboard shows status in real time — with max 200ms latency, SOC2-compliant, scalable to 50,000 active publications."
 
-This declaration spans behavior, constraints, and operational requirements simultaneously. The specification lives at the product level, and the "engine" (AI agents, human developers, or a hybrid) realizes it.
+This declaration spans behavior, constraints, and runtime requirements simultaneously. The specification lives at the product level, and the "engine" (AI agents, human developers, or a hybrid) realizes it.
 
 ### 4.2 Where the analogy diverges: simulation before production
 
@@ -259,12 +263,12 @@ The gap analysis in Section 2 posed six questions; the Terraform lifecycle and t
 
 | Element             | Terraform (Infrastructure)                              | Civil Engineering                                  | Product Level                                                                           |
 | ------------------- | ------------------------------------------------------- | -------------------------------------------------- | --------------------------------------------------------------------------------------- |
-| **Specification**   | `.tf` files — declarative desired state                 | Blueprints + structural calculations               | Event Model + Experience Model + Operational/Policy Constraints                         |
-| **Providers**       | Plugins encoding substrate properties (AWS, Azure, GCP) | Material datasheets (steel grades, concrete specs) | Technical substrate profiles (DB latency, broker throughput, framework characteristics) |
+| **Specification**   | `.tf` files — declarative desired state                 | Blueprints + structural calculations               | Event Model + Experience Model + Runtime Model + Operations Model, with the Policy Model across all four |
+| **Providers**       | Plugins encoding substrate properties (AWS, Azure, GCP) | Material datasheets (steel grades, concrete specs) | Platform catalog: known properties of each class of part (DB latency, broker throughput). The Runtime Model binds to a class, never to a vendor |
 | **State**           | `.tfstate` — what actually exists now                   | As-built documentation                             | Current system state representation for diffing                                         |
 | **Plan**            | `terraform plan` — diff + changeset preview             | Structural analysis, bill of materials             | State diff + Decider-based behavioral simulation                                        |
 | **Apply**           | `terraform apply` — controlled execution                | Construction by licensed contractors               | AI agents implement verified plan                                                       |
-| **Drift detection** | Actual vs. desired state comparison                     | Building inspection, structural monitoring         | Production event stream validation against specification                                |
+| **Drift detection** | Actual vs. desired state comparison                     | Building inspection, structural monitoring         | Production event stream and envelope validation against specification; what is found is handled through the Operations Model |
 
 The critical difference is in the **Plan** element. Terraform's plan is a state diff, necessary but insufficient for products. The product-level plan adds behavioral simulation via Deciders: not just *what needs to change*, but *whether the changed system will behave correctly*. This is where Software Civil Engineering extends the infrastructure paradigm.
 
@@ -276,28 +280,48 @@ Combining these elements produces a unified model:
 Specification {
     EventModel      → behavior (commands, events, views)
     ExperienceModel → habitability (interactions, accessibility, cognitive load)
-    Deciders        → executable behavioral contracts (pure functions)
-    Providers       → technical substrate with known properties
-    Constraints     → NFRs, policies, budgets
+    RuntimeModel    → substrate (targets, parts, bindings, envelope of load and failure examples)
+    OperationsModel → operations (signals, operators, actions, human gates, done conditions)
+    PolicyModel     → rules over the other four (labels, rule packs per regime)
 }
 
-Plan     = diff(CurrentState, Specification) + simulate(Deciders, Scenarios)
-Verify   = evaluate(Plan, against: Constraints)
+Deciders = executable(EventModel)
+Catalog  = known properties of each class of part, per vendor
+
+Plan     = diff(CurrentState, Specification) + simulate(Deciders, Scenarios) + check(RuntimeModel.envelope, Catalog)
+Verify   = evaluate(Plan, against: PolicyModel)
 Apply    = agents.implement(Plan)
-Observe  = drift_detection(Production, Specification)
+Observe  = drift_detection(Production, Specification) → operate(OperationsModel) → lesson(Specification)
 ```
 
-This lifecycle — **Specify → Plan → Verify → Apply → Observe** — is the operational core of Software Civil Engineering.
+This lifecycle — **Specify → Plan → Verify → Apply → Observe** — is the operational core of Software Civil Engineering. The Operations Model does not add a sixth step; it specifies what happens on the arrow from Observe back to Specify.
 
 ![The Software Civil Engineering Lifecycle](sce-lifecycle.svg)
 *Specify → Plan → Verify → Apply → Observe, with drift feeding back into specification refinement.*
 
-## 5. The Four Specification Layers
+## 5. The Five Specification Models
 
-The unified specification requires four distinct but integrated layers, each addressing a different class of engineering concern.
+A system can fail in five distinct ways, and each calls for its own specification:
 
-![The Four Specification Layers](four-spec-layers.svg)
-*Four complementary layers constitute the unified specification.*
+1. **It does the wrong thing.** The Event Model specifies behavior.
+2. **It does the right thing and cannot be used.** The Experience Model specifies habitability.
+3. **It works on the drawing board and not where it runs.** The Runtime Model specifies where the system runs, and how well.
+4. **It runs, and every ticket and incident is handled by hand, after the fact.** The Operations Model specifies how the system is operated.
+5. **It breaks a rule.** The Policy Model specifies what rules the other four must obey.
+
+Civil engineering separates the same five: the functional drawings, the architect's design, the structural calculations for a given site, the operation and maintenance regime, and the building code that applies to all of them.
+
+There is a pattern in the first four. Two subjects are specified, the domain and the running system, and each gets two documents. One is exact: it declares facts in a small, closed vocabulary, and its examples are its tests. The other is written for the one who has to act: it adds no new facts, and records judgment about what that actor should see and be able to do.
+
+|                                | The domain                                      | The running system                                        |
+| ------------------------------ | ----------------------------------------------- | --------------------------------------------------------- |
+| **Exact; examples are tests**  | Event Model: what the system does               | Runtime Model: where it runs, and how well                |
+| **For the one who acts**       | Experience Model: how humans and AI inhabit it  | Operations Model: how the running system is operated      |
+
+The Policy Model is not a fifth layer on top. It cuts through the other four.
+
+![The Five Specification Models](five-spec-models.svg)
+*Four models as rings around the unified specification, ordered by derivation, not importance. The Policy Model is not a ring: it cuts through all four.*
 
 ### 5.1 The Event Model: behavioral specification
 
@@ -305,51 +329,80 @@ This is the core: what the system *does*. Commands it accepts, events it records
 
 **Verification method:** Scenario simulation at design time; automated acceptance tests derived from Given-When-Then specifications at implementation time; event stream validation against the model at runtime.
 
-**Civil engineering analog:** Architectural blueprints, the functional design of the structure.
+**Civil engineering analog:** Functional blueprints, the functional design of the structure.
 
-### 5.2 The Operational Model: substrate specification
-
-This layer describes the system's operational characteristics and the known properties of its technical substrate. It includes:
-
-- **Load profiles**: normal and peak usage scenarios with quantified expectations
-- **Failure modes**: what happens when components degrade or fail
-- **Resource budgets**: memory, CPU, network, and storage constraints per component
-- **Provider characteristics**: known performance profiles of the specific technology stack (database latency characteristics, message broker throughput, framework overhead)
-
-**Verification method:** Load simulation before implementation; performance testing against budgets during implementation; anomaly detection against load profiles at runtime.
-
-**Civil engineering analog:** Structural calculations and material datasheets, the physical properties that determine whether the design is feasible.
-
-### 5.3 The Policy Model: invariant specification
-
-This layer captures constraints that must hold everywhere, always, regardless of specific behavior or operational context:
-
-- Security policies (encryption at rest, authentication requirements, access control rules)
-- Compliance requirements (audit trail retention, data residency, regulatory mandates)
-- Architectural invariants (no synchronous cross-boundary calls, all state changes via events, no direct database access from UI layer)
-
-**Verification method:** Static analysis and automated policy enforcement at implementation time; adversarial testing (security scanning, penetration testing) at verification time; continuous compliance monitoring at runtime.
-
-**Civil engineering analog:** Building codes and regulations, the non-negotiable constraints that override design preferences.
-
-### 5.4 The Experience Model: habitability specification
+### 5.2 The Experience Model: habitability specification
 
 A building can satisfy every structural code and still be uninhabitable: poorly lit, acoustically hostile, inaccessible, disorienting. The structural engineer certifies that the building will not fall down; the architect ensures that people will want to live in it. These are distinct competencies addressing distinct failure modes, and civil engineering treats them as such.
 
-Software faces the same duality. A system can pass every Given-When-Then contract, meet every latency budget, and satisfy every compliance invariant while remaining unusable: confusing interactions, missing affordances, inaccessible interfaces, overwhelming cognitive load. The first three specification layers, Behavioral, Operational, and Policy, correspond to the structural engineer's domain. The Experience Model corresponds to the architect's: it specifies the conditions under which the system is not merely correct but *habitable*.
+Software faces the same duality. A system can pass every Given-When-Then contract, meet every latency budget, and satisfy every compliance invariant while remaining unusable: confusing interactions, missing affordances, inaccessible interfaces, overwhelming cognitive load. The two exact models, Event and Runtime, correspond to the structural engineer's domain. The Experience Model corresponds to the architect's: it specifies the conditions under which the system is not merely correct but *habitable*. The one who inhabits need not be a person. An AI agent acting for a user is served by the same model, because it says what an actor may perceive and do, never how a screen is drawn.
 
 Don Norman's concept of *affordances*, the perceived and actual properties of an object that suggest how it can be used \[25\], provides the foundational vocabulary. A door handle affords pulling; a flat plate affords pushing. When the affordance contradicts the required action, users fail, not because the mechanism is broken but because the design is uninhabitable. Software interfaces exhibit the same pathology: a button that looks disabled but is clickable, a workflow that requires six steps where the user's mental model expects two, an error message that names an internal exception rather than a recovery path.
 
 The Experience Model specifies:
 
 - **Interaction flows and affordances**: how users perceive available actions and system state; the mapping between user intent and system response
-- **Accessibility requirements**: WCAG conformance levels, assistive technology support, inclusive design constraints
+- **Accessibility requirements**: WCAG conformance levels, assistive technology support, inclusive design constraints (the legal floor comes from the Policy Model, Section 5.5)
 - **Information architecture**: cognitive load budgets, navigability, learnability expectations
 - **Feedback and error recovery**: system status visibility, error messaging, recovery paths
 
 **Verification method:** Heuristic evaluation and cognitive walkthrough at design time; automated accessibility testing and interaction pattern conformance at implementation time; user behavior analytics at runtime (see Section 6.1, Loop 3).
 
 **Civil engineering analog:** Architectural design and habitability standards, the specifications that ensure a structure is not merely safe but livable.
+
+### 5.3 The Runtime Model: substrate specification
+
+This model says where the system runs, and how well. It is the Event Model's counterpart for the running system: a small vocabulary of declarations, checked by examples. It declares:
+
+- **Targets**: the places the system runs, for example a sandbox and production
+- **Parts**: the components each target needs, most of them derived from the Event Model rather than written by hand
+- **Bindings**: roles, external providers, and secrets, named by class and never by vendor
+- **Envelope**: examples in Given-When-Then form. Given a load or a failure, then bounds on latency, success, recovery time, data loss, and cost. Load profiles, failure modes, resource budgets, and service levels live here
+
+The model knows topology, never the cloud vendor. Vendor terms sit in one platform catalog, the product-level successor to Terraform's providers, which records the known properties of each class of part. From model and catalog, infrastructure, pipelines, and monitors can be derived mechanically, which turns Terraform from this article's precedent into one of its outputs.
+
+**Verification method:** Envelope examples evaluated against cataloged properties before implementation; the same examples run as load and failure tests at implementation time; the same examples again as monitors at runtime, where a breached bound is drift.
+
+**Civil engineering analog:** The site plan, the structural calculations, and the material datasheets. Design load cases are envelope examples, and a drawing names a steel grade, not a steel mill.
+
+### 5.4 The Operations Model: operations specification
+
+A structure in service is operated, not just built. Civil engineering specifies that too: the inspection schedule, the sensors that watch a bridge for the crack before it matters, the fire strategy for the day something goes wrong, and the inquiry after a failure that ends in a changed code \[4\].
+
+Software has left this part to people who react. A ticket arrives, an alert fires, whoever is awake decides what to do, and what they learned stays in their head. The Operations Model specifies the operations themselves, so that agents can run them with humans on the loop. Its subject is everything that happens to a system after it ships: customer service tickets, incident management, on-call, and the standing work of finding problems and improvements before a customer does. It specifies:
+
+- **Signals**: what starts a piece of operational work. Reactive signals are a customer's ticket, an alert, a failing Event Model example, or a breached Runtime Model envelope. Proactive signals are a trend toward a bound, a cost that drifts, or a pattern in how people actually use the system
+- **Operators**: who does the work, agent or human, for each kind of signal
+- **Context and actions**: what an operator may see (the event record, the telemetry, the product analytics, the specification itself) and what it may do (answer the customer, correct a record through a command, roll back, scale, replay, rebuild, propose a change to the specification)
+- **Human gates**: for each action, whether the agent acts and reports, asks first, or submits its work for review
+- **Clock and done condition**: how long the answer may take, and what counts as answered
+- **Lesson**: every piece of work closes with one: a new rule, a new example, a change to the specification, or an explicit acceptance
+
+Two properties follow. Operations run against the same specification the system was built from, so an agent investigating an incident reads what the system is supposed to do, not only what its code happens to do. And operations become proactive: an agent that watches telemetry and product usage does not wait for the ticket. It arrives with a proposal and the evidence for it.
+
+> [!info] Already visible in practice.
+> Agents that operate are no longer a forecast. Cognition's Devin "proactively responds to new bug reports, incidents, and requests, and starts investigating immediately"; it posts a summary, opens a pull request when the fix is clear, and tags the right owner when the issue needs a human \[31\]. LangChain names the pattern: *ambient agents* "listen to an event stream and act on it accordingly," and it names three patterns for involving a human: notify, question, and review \[32\]. PostHog, observing "99.8% of session recordings going unopened," runs proactive analytics agents over product data \[33\]. Each of these is configured product by product, inside a vendor's tool. The Operations Model lifts that configuration into the specification, next to the behavior it operates on.
+
+**Verification method:** Walkthrough from the operator's side at design time; rehearsal at implementation time, replaying recorded tickets and incidents against the model to confirm that the right work starts, stays within its human gates, and reaches its done condition; at runtime, each piece of work measured against its clock and done condition, and each proactive proposal tracked to acceptance or rejection.
+
+**Civil engineering analog:** The operation and maintenance regime of a structure in service: the inspection schedule and structural health monitoring that find the crack early, the fire strategy and drills for the day something goes wrong, and the failure inquiry as lesson.
+
+### 5.5 The Policy Model: rules across all four
+
+Building codes are not a layer of a building. No one draws a code floor. The fire code reaches into the floor plan, the structure, the materials, and the evacuation routes at once, and the plan checker who applies it designs nothing: the checker approves or rejects, and keeps the file.
+
+The Policy Model works the same way. It is a type system over the other four models: labels on their things (this field is personal data; this action is privileged) and rule packs, one per regime. It only rejects specifications and collects evidence. It never generates. One example per model:
+
+- **Event Model**: personal data in events, for example under GDPR
+- **Experience Model**: surfaces everyone can use, for example under the European Accessibility Act
+- **Runtime Model**: access, change, and availability, for example under SOC 2
+- **Operations Model**: customer service ticket resolution and incident response, for example under ISO 27001
+
+Architectural invariants, such as "all state changes via events," are rules about how every system is built. They belong to the harness, not to any one product's specification.
+
+**Verification method:** Rule packs applied to all four models at design time, where a violating specification is rejected before anything is built; evidence collected at implementation time and at runtime for the regime that asks for it; adversarial testing (security scanning, penetration testing) of what the rules protect.
+
+**Civil engineering analog:** Building codes and regulations applied as plan review: non-negotiable, cutting across every drawing set, owned by no single discipline.
 
 ## 6. The Eval System: Software's Simulation Engine
 
@@ -358,13 +411,15 @@ The Experience Model specifies:
 The simulation capability for software is not a single tool but a system of three eval loops that operate at different phases, each leveraging the Decider pattern's property of pure, side-effect-free execution:
 
 **Loop 1 — Design-time simulation.**
-Before any code is written (by human or agent), the Deciders derived from the Event Model are executed against scenarios. "What happens if a publisher submits 10,000 articles simultaneously? What happens if a funder changes its open-access mandate mid-publication?" Because the Functional Core / Imperative Shell architecture confines all decision logic to pure functions, these simulations run at near-zero cost: no databases, no infrastructure, no deployment. The flow is simulated through the event timeline to find logical errors, missing events, and inconsistent states. This is the structural analysis step: proving the design before realization. In parallel, the Experience Model is verified through heuristic evaluation and cognitive walkthrough: do the specified interaction flows match user mental models? Are affordances consistent? Are accessibility requirements met by the proposed design?
+Before any code is written (by human or agent), the Deciders derived from the Event Model are executed against scenarios. "What happens if a publisher submits 10,000 articles simultaneously? What happens if a funder changes its open-access mandate mid-publication?" Because the Functional Core / Imperative Shell architecture confines all decision logic to pure functions, these simulations run at near-zero cost: no databases, no infrastructure, no deployment. The flow is simulated through the event timeline to find logical errors, missing events, and inconsistent states. This is the structural analysis step: proving the design before realization. The Runtime Model's envelope is checked here too: each load and failure example is evaluated against the cataloged properties of the parts it binds to, the equivalent of running the load cases before ordering the steel. The Policy Model's rule packs are applied to all four models, so a specification that breaks a rule is rejected before anything is built. In parallel, the Experience Model is verified through heuristic evaluation and cognitive walkthrough: do the specified interaction flows match user mental models? Are affordances consistent? Are accessibility requirements met by the proposed design?
 
 **Loop 2 — Implementation-time evals.**
-When an AI agent implements a slice, the generated code is executed against an eval set *derived automatically from the Event Model.* Each Given-When-Then scenario (each Decider contract) becomes an automated acceptance test. The agent "passes" only if the code satisfies the specification, not vaguely but deterministically. Operational Model constraints add quantitative verification: the implementation must also meet latency budgets, resource limits, and resilience requirements. Policy Model constraints add invariant checks: security scanning, compliance verification, architectural conformance. Experience Model constraints add habitability checks: automated accessibility testing (WCAG conformance), interaction pattern conformance against the specified flows, and cognitive load verification against information architecture budgets.
+When an AI agent implements a slice, the generated code is executed against an eval set *derived automatically from the Event Model.* Each Given-When-Then scenario (each Decider contract) becomes an automated acceptance test. The agent "passes" only if the code satisfies the specification, not vaguely but deterministically. The Runtime Model's envelope adds quantitative verification: each example (given this load or this failure) is run against the implementation, which must stay within the stated bounds on latency, success, recovery time, data loss, and cost. The Operations Model is rehearsed: recorded tickets and incidents are replayed to confirm that the right work starts, stays within its human gates, and reaches its done condition. The Policy Model's rule packs are checked again against what was built, and the results (security scanning, compliance verification) are kept as evidence. Experience Model constraints add habitability checks: automated accessibility testing (WCAG conformance), interaction pattern conformance against the specified flows, and cognitive load verification against information architecture budgets.
 
 **Loop 3 — Runtime verification.**
-In production, actual events are validated against the expected model. Anomaly detection identifies patterns that should never occur according to the specification. Event sourcing provides a significant advantage here: the complete, immutable event log is a natural audit trail and verification corpus. Drift detection (the `terraform plan` equivalent) continuously compares production behavior against the specification and flags divergence. The Experience Model adds a distinct runtime signal: *desire path detection.* In landscape architecture, desire paths are the trails worn into grass by pedestrians who bypass the designed walkways; some universities now wait to see where students actually walk before paving paths. The software equivalent is user behavior analytics that reveal where users deviate from designed interaction flows, retry unexpectedly, abandon tasks, or improvise workarounds. These are not specification violations in the behavioral sense (the system did what the Event Model said); they are habitability failures (the system did what was specified, but what was specified does not match how humans actually work). Desire path data feeds back into the Experience Model, closing the loop between specified habitability and observed habitability.
+In production, actual events are validated against the expected model. Anomaly detection identifies patterns that should never occur according to the specification. Event sourcing provides a significant advantage here: the complete, immutable event log is a natural audit trail and verification corpus. Drift detection (the `terraform plan` equivalent) continuously compares production behavior against the specification and flags divergence. Every envelope example in the Runtime Model is also a monitor, and a breached bound is drift of the same standing as an event the model does not allow. The Experience Model adds a distinct runtime signal: *desire path detection.* In landscape architecture, desire paths are the trails worn into grass by pedestrians who bypass the designed walkways; some universities now wait to see where students actually walk before paving paths. The software equivalent is user behavior analytics that reveal where users deviate from designed interaction flows, retry unexpectedly, abandon tasks, or improvise workarounds. These are not specification violations in the behavioral sense (the system did what the Event Model said); they are habitability failures (the system did what was specified, but what was specified does not match how humans actually work). Desire path data feeds back into the Experience Model, closing the loop between specified habitability and observed habitability.
+
+Loop 3 detects; the Operations Model acts. A customer's ticket, a failing Event Model example, or a breached envelope starts a piece of operational work, and so does a trend that has not yet become any of these: a bound being approached, a desire path forming. An agent investigates against the specification, acts within its human gates, and closes with a lesson: a new rule, a new example, a specification change, or an explicit acceptance. That lesson is what travels back to Loop 1. Civil engineering closes the same loop more slowly, through the failure inquiry that changes the code.
 
 > [!info] A pioneer in practice.
 > Datadog's engineering organization has demonstrated that layered verification from formal specification to production telemetry is practically achievable \[18\]. Their approach layers formal specifications (TLA+) → deterministic simulation testing → model checking → formal verification → production telemetry, creating a closed loop where production observations refine the verification harness. While applied to infrastructure-level systems rather than product-level specification, their work shows that the verification pyramid this article proposes is not theoretical. It is an emerging engineering practice whose principles are ready to be lifted to the product level.
@@ -376,10 +431,11 @@ In production, actual events are validated against the expected model. Anomaly d
 
 A critical extension of the eval system: rather than a single agent that builds and self-verifies, the model calls for *adversarial* AI verification, with separate agents that attempt to break implementations:
 
-- A **security agent** that probes for vulnerabilities against the Policy Model
-- A **load agent** that stress-tests against the Operational Model
 - A **consistency agent** that verifies behavioral correctness against the Event Model
 - A **habitability agent** that evaluates accessibility conformance, interaction consistency, and cognitive load against the Experience Model
+- A **load agent** that stress-tests and injects failures against the Runtime Model's envelope
+- A **rehearsal agent** that replays recorded tickets and incidents against the Operations Model, checking that the right work starts, that no action slips past its human gate, and that the done condition is reached
+- A **security agent** that probes for violations of Policy Model rules wherever they bind: personal data in events, access and secrets at runtime, privileged actions in operations
 
 This mirrors civil engineering practice where the structural engineer who verifies a design is independent of the architect who created it. Trust is placed in the verification system, not in the implementer's self-assessment.
 
@@ -387,26 +443,27 @@ This mirrors civil engineering practice where the structural engineer who verifi
 
 ### 7.1 Specification as strategy
 
-If the specification encompasses behavior, experience, operational characteristics, and policy constraints, then **the specification is the product**, and the historical separation between "the business side" and "the tech side" narrows sharply. A product leader who defines "publishers need real-time compliance checking with sub-second response times, accessible to screen readers, with clear status feedback at each step" is simultaneously writing behavioral specification (Event Model), experience requirements (Experience Model), performance requirements (Operational Model), and compliance constraints (Policy Model). No translation step. No alignment ceremony. One model.
+If the specification encompasses behavior, experience, runtime characteristics, operations, and the policy rules across them, then **the specification is the product**, and the historical separation between "the business side" and "the tech side" narrows sharply. A product leader who defines "publishers need real-time compliance checking with sub-second response times, accessible to screen readers, with clear status feedback at each step" is simultaneously writing behavioral specification (Event Model), experience requirements (Experience Model), performance bounds (Runtime Model), and compliance rules (Policy Model). No translation step. No alignment ceremony. One model.
 
 ### 7.2 Specification ownership as leadership function
 
-This has organizational implications. If specification ownership determines product direction, technical feasibility, and operational characteristics simultaneously, then it is not an architecture function. It is a **leadership function.**
+This has organizational implications. If specification ownership determines product direction, technical feasibility, and runtime characteristics simultaneously, then it is not an architecture function. It is a **leadership function.**
 
 An architect operates within given constraints: they receive a problem and design the optimal technical solution. A leader defines the constraints: they determine which problems to solve, with what properties, and in what order.
 
 The person or team that controls the specification controls the product. This is a strategic leadership responsibility, not a technical delegation. It requires the ability to:
 
 - Facilitate Event Modeling to extract and formalize business behavior
-- Define provider characteristics with sufficient technical understanding
-- Express constraints formally with engineering judgment
+- Set targets and bounds (load, failure, recovery, cost) with sufficient technical understanding
+- Decide what an operating agent may do unasked, what it must ask first, and what a human reviews
+- Express policy rules formally with engineering judgment
 - Prioritize and sequence slices with product strategic awareness
 
 ### 7.3 Scaling specification through governance
 
 If specification ownership is a leadership function, it does not scale by hiring more architects. It scales by formalizing the specification format sufficiently that leadership can delegate *parts* of the specification work without losing coherence.
 
-This requires a governance mechanism analogous to infrastructure-as-code change management: pull requests on the specification, not on the code. Domain teams may propose new slices in the Event Model, but constraint definitions and provider selections may require leadership validation. The specification becomes a governed artifact with access controls, review processes, and audit trails, just as building permits require review and approval before construction begins.
+This requires a governance mechanism analogous to infrastructure-as-code change management: pull requests on the specification, not on the code. Domain teams may propose new slices in the Event Model, but envelope bounds, policy rule packs, and additions to the platform catalog may require leadership validation. The specification becomes a governed artifact with access controls, review processes, and audit trails, just as building permits require review and approval before construction begins.
 
 ## 8. Implications for Roles and Organizations
 
@@ -433,10 +490,10 @@ In a Software Civil Engineering organization, the most valuable human capabiliti
 The traditional developer/architect/tech lead taxonomy gives way to roles organized around the specification lifecycle:
 
 - **Domain Engineers**: facilitate Event Modeling, extract behavioral specifications from stakeholders, maintain the Event Model. Evolution of business analyst + domain architect.
-- **Harness Engineers**: define operational and policy constraints, maintain provider profiles, design eval criteria — the integrated harness that makes agent autonomy safe. Evolution of performance engineer + security engineer + platform architect.
+- **Harness Engineers**: define the Runtime Model's envelope and the Policy Model's rule packs, maintain the platform catalog, design eval criteria — the integrated harness that makes agent autonomy safe. Evolution of performance engineer + security engineer + platform architect.
 - **Experience Engineers**: specify interaction flows, accessibility requirements, and cognitive load budgets; design heuristic evaluation criteria; monitor user behavior analytics for habitability drift. Evolution of UX designer + accessibility specialist + interaction designer.
-- **Quality Engineers**: build and maintain the eval system, design adversarial testing strategies, monitor production drift. Evolution of QA + SRE + compliance.
-- **Specification Leads**: own the unified specification for a product area, govern changes, ensure coherence across behavioral, experience, operational, and policy layers. A leadership function, not an architecture role.
+- **Quality Engineers**: build and maintain the eval system, design adversarial testing strategies, monitor production drift, and maintain the Operations Model: its signals, human gates, and rehearsals. Evolution of QA + SRE + compliance.
+- **Specification Leads**: own the unified specification for a product area, govern changes, ensure coherence across the five models. A leadership function, not an architecture role.
 
 ### 8.4 Functional convergence
 
@@ -444,9 +501,9 @@ The role archetypes above describe convergence at the individual level. The same
 
 Traditionally, product management owns "what to build," design owns "how it feels," and engineering owns "how it works." These are separate functions with separate reporting lines, separate tooling, and alignment ceremonies (roadmap reviews, design handoffs, sprint planning) to keep them synchronized. The ceremonies exist because each function maintains its own representation of the product, and the representations drift.
 
-When the unified specification encompasses behavior (Event Model), experience (Experience Model), operational characteristics, and policy constraints, the boundaries between these functions dissolve. A specification that defines both what the system does and how users experience it is simultaneously a product artifact, a design artifact, and an engineering artifact. The alignment ceremony becomes redundant because there is one model, not three translations of it.
+When the unified specification encompasses behavior (Event Model), experience (Experience Model), the runtime (Runtime Model), operations (Operations Model), and the rules across them (Policy Model), the boundaries between these functions dissolve. A specification that defines both what the system does and how users experience it is simultaneously a product artifact, a design artifact, and an engineering artifact. The alignment ceremony becomes redundant because there is one model, not three translations of it.
 
-The three functions converge into a single R&D function organized around the specification lifecycle: Specify → Plan → Verify → Apply → Observe. This is not a merger of convenience; it is a structural consequence of specification unification. Product concerns map to the Behavioral and Policy layers, design concerns map to the Experience layer, and engineering concerns map to the Operational layer and provider knowledge. The specification is the shared language that makes functional boundaries unnecessary.
+The three functions converge into a single R&D function organized around the specification lifecycle: Specify → Plan → Verify → Apply → Observe. This is not a merger of convenience; it is a structural consequence of specification unification. Product concerns map to the Event Model, design concerns map to the Experience Model, and engineering concerns map to the Runtime Model and the platform catalog. The Operations Model reaches the functions the three-way split never counted, customer service and on-call, and the Policy Model belongs to all of them. The specification is the shared language that makes functional boundaries unnecessary.
 
 Foundation Capital's analysis of organizational restructuring in the age of AI agents observes this convergence independently: organizations are already collapsing "three traditional roles (product, engineering, design)" into unified structures \[26\]. What the market is discovering empirically, the specification model explains disciplinarily: when one artifact captures what to build, how it should feel, and how it must perform, maintaining three separate functions to govern those concerns is organizational overhead without engineering justification.
 
@@ -518,7 +575,7 @@ Building codes are maintained by institutions (ISO, national standards bodies, p
 
 ### 10.4 The emergent complexity boundary
 
-There exists a class of technical decisions that are genuinely emergent. They arise from the interaction between domain behavior, user context, technical substrate, and specific operational conditions in ways that resist formalization. "This event stream structure will create a hot partition given *our specific* usage pattern" or "this interaction flow will overwhelm users in *our specific* domain context" requires understanding of all four layers simultaneously in a context-dependent way. Whether this can be fully formalized or whether it represents a permanent boundary for the model remains an open question.
+There exists a class of technical decisions that are genuinely emergent. They arise from the interaction between domain behavior, user context, technical substrate, and specific operational conditions in ways that resist formalization. "This event stream structure will create a hot partition given *our specific* usage pattern" or "this interaction flow will overwhelm users in *our specific* domain context" requires understanding of all five models simultaneously in a context-dependent way. Whether this can be fully formalized or whether it represents a permanent boundary for the model remains an open question.
 
 **Consequence if unresolved:** Some engineering decisions may permanently require human judgment, limiting the degree of agent autonomy achievable. This is not necessarily a failure (civil engineering also requires experienced engineers for novel structures), but it bounds the model's applicability.
 
@@ -526,7 +583,7 @@ There exists a class of technical decisions that are genuinely emergent. They ar
 
 The infrastructure precedent proved that craft-to-engineering transformation is achievable within the software domain. The task now is to lift it from the infrastructure level to the product level.
 
-Event Modeling, made executable through the Decider pattern and extended with Experience, Operational, and Policy layers, provides the specification language for this lift. Each Given-When-Then slice is simultaneously a specification, a test, and a simulation scenario, executable as a pure function without infrastructure. The Experience Model adds what structural calculations alone cannot: the assurance that what is built is not merely correct but habitable. Operationalized through the Specify → Plan → Verify → Apply → Observe lifecycle, the result is a viable foundation for Software Civil Engineering.
+Event Modeling, made executable through the Decider pattern and extended with Experience, Runtime, and Operations Models under a Policy Model that cuts across all of them, provides the specification language for this lift. Each Given-When-Then slice is simultaneously a specification, a test, and a simulation scenario, executable as a pure function without infrastructure. The Experience Model adds what structural calculations alone cannot: the assurance that what is built is not merely correct but habitable. The Operations Model adds what no drawing can: a specified way of running what was built, so that tickets and incidents are handled by agents against the same specification and problems are found before a customer reports them. Operationalized through the Specify → Plan → Verify → Apply → Observe lifecycle, the result is a viable foundation for Software Civil Engineering.
 
 What follows from this is a paradigm where specification precision replaces implementation skill as the primary value driver, where technical leadership becomes specification governance, and where AI agents serve as the execution engine of a properly specified engineering process. The specification does not describe the product; it *is* the product, and the organizations that grasp this will not merely be more productive. They will be operating in a fundamentally different mode: quality *and experimentation* determined upstream, at the specification level, not downstream at the implementation level.
 
@@ -595,3 +652,9 @@ The bridges will not fall because they were designed not to.
 \[29\] S. Thomke, *Experimentation Matters: Unlocking the Potential of New Technologies for Innovation*, Harvard Business School Press, 2003. Demonstrates empirically that reducing the cost of experimentation increases innovation rate, and that simulation technologies shift experimentation from physical to virtual domains, enabling earlier and more frequent iteration.
 
 \[30\] C. Meiklejohn, "Software Engineering Is Becoming Civil Engineering," christophermeiklejohn.com, April 2026. https://christophermeiklejohn.com/ai/engineering/2026/04/01/software-engineering-is-becoming-civil-engineering.html. Examines the AI-driven role split in software engineering through the civil engineering analogy, focusing on platform engineering as the structural discipline and the apprenticeship gap.
+
+\[31\] Cognition, "Introducing Auto-Triage," cognition.com, May 2026. https://cognition.com/blog/auto-triage. Describes an agent that monitors incoming bug reports, alerts, and incidents, investigates them without being prompted, and returns a summary, an owner, or a pull request.
+
+\[32\] H. Chase, "Introducing ambient agents," LangChain Blog, January 2025. https://www.langchain.com/blog/introducing-ambient-agents. Defines ambient agents as agents that act on event streams rather than on chat messages, and names three human-in-the-loop patterns: notify, question, and review.
+
+\[33\] I. Vanagas, "Analytics has changed. Here's what to do about it," PostHog Newsletter, November 2026. https://posthog.com/newsletter/analytics-changed. Describes proactive analytics agents that work over product data with defined skills and output formats, and reports how little recorded usage data people ever open.

@@ -24,55 +24,57 @@
   <rect x="700" y="70" width="220" height="280" rx="8" fill="#2c3e50" opacity="0.07" stroke="#2c3e50" stroke-width="1.5" stroke-dasharray="6,3"/>
   <text x="810" y="100" text-anchor="middle" font-size="13" font-weight="700" fill="#2c3e50">R&amp;D</text>
 
-  <!-- Four specification layer boxes inside R&D -->
-  <!-- Behavioral: y=115, h=42 -->
-  <rect x="720" y="115" width="180" height="42" rx="5" fill="#27ae60" opacity="0.9" stroke="#1e8449" stroke-width="1"/>
-  <text x="810" y="133" text-anchor="middle" font-size="12" font-weight="600" fill="#fff">Behavioral</text>
-  <text x="810" y="148" text-anchor="middle" font-size="10" fill="#d5f5e3">(Event Model)</text>
+  <!-- Four model boxes inside R&D, with Policy as a bar across all four -->
+  <!-- Event: y=112, h=40 -->
+  <rect x="720" y="112" width="148" height="40" rx="5" fill="#27ae60" opacity="0.9" stroke="#1e8449" stroke-width="1"/>
+  <text x="794" y="129" text-anchor="middle" font-size="12" font-weight="600" fill="#fff">Behavioral</text>
+  <text x="794" y="144" text-anchor="middle" font-size="10" fill="#d5f5e3">(Event Model)</text>
 
-  <!-- Experience: y=167, h=42 -->
-  <rect x="720" y="167" width="180" height="42" rx="5" fill="#16a085" opacity="0.9" stroke="#138d75" stroke-width="1"/>
-  <text x="810" y="185" text-anchor="middle" font-size="12" font-weight="600" fill="#fff">Experience</text>
-  <text x="810" y="200" text-anchor="middle" font-size="10" fill="#d1f2eb">(Experience Model)</text>
+  <!-- Experience: y=160, h=40 -->
+  <rect x="720" y="160" width="148" height="40" rx="5" fill="#16a085" opacity="0.9" stroke="#138d75" stroke-width="1"/>
+  <text x="794" y="177" text-anchor="middle" font-size="12" font-weight="600" fill="#fff">Experience</text>
+  <text x="794" y="192" text-anchor="middle" font-size="10" fill="#d1f2eb">(Experience Model)</text>
 
-  <!-- Operational: y=219, h=42 -->
-  <rect x="720" y="219" width="180" height="42" rx="5" fill="#e67e22" opacity="0.9" stroke="#ca6f1e" stroke-width="1"/>
-  <text x="810" y="237" text-anchor="middle" font-size="12" font-weight="600" fill="#fff">Operational</text>
-  <text x="810" y="252" text-anchor="middle" font-size="10" fill="#fdebd0">(Substrate + Providers)</text>
+  <!-- Runtime: y=208, h=40 -->
+  <rect x="720" y="208" width="148" height="40" rx="5" fill="#e67e22" opacity="0.9" stroke="#ca6f1e" stroke-width="1"/>
+  <text x="794" y="225" text-anchor="middle" font-size="12" font-weight="600" fill="#fff">Runtime</text>
+  <text x="794" y="240" text-anchor="middle" font-size="10" fill="#fdebd0">(Runtime Model)</text>
 
-  <!-- Policy: y=271, h=42 -->
-  <rect x="720" y="271" width="180" height="42" rx="5" fill="#8e44ad" opacity="0.9" stroke="#7d3c98" stroke-width="1"/>
-  <text x="810" y="289" text-anchor="middle" font-size="12" font-weight="600" fill="#fff">Policy</text>
-  <text x="810" y="304" text-anchor="middle" font-size="10" fill="#e8daef">(Invariants + Compliance)</text>
+  <!-- Operations: y=256, h=40 -->
+  <rect x="720" y="256" width="148" height="40" rx="5" fill="#8e44ad" opacity="0.9" stroke="#7d3c98" stroke-width="1"/>
+  <text x="794" y="273" text-anchor="middle" font-size="12" font-weight="600" fill="#fff">Operations</text>
+  <text x="794" y="288" text-anchor="middle" font-size="10" fill="#e8daef">(Operations Model)</text>
+
+  <!-- Policy: a bar across all four, x=876, y=112..296 -->
+  <rect x="876" y="112" width="26" height="184" rx="5" fill="#c0392b" opacity="0.9" stroke="#922b21" stroke-width="1"/>
+  <text transform="translate(893,204) rotate(-90)" text-anchor="middle" font-size="12" font-weight="600" fill="#fff">Policy</text>
+  <text x="810" y="322" text-anchor="middle" font-size="10" fill="#922b21">Policy Model: rules across all four</text>
 
   <!-- Lifecycle label below R&D box -->
   <text x="810" y="370" text-anchor="middle" font-size="11" font-weight="600" fill="#2c3e50">Specify → Plan → Verify → Apply → Observe</text>
 
   <!-- ===== FLOWS (Sankey-style bezier curves) ===== -->
   <!--
-    Product Management → Behavioral (green) + Policy (purple)
-    Design → Experience (teal)
-    Engineering → Operational (orange) + Policy (purple)
+    Product -> Behavioral (green)
+    Design -> Experience (teal)
+    Engineering -> Runtime (orange) + Operations (purple)
+    Policy is not a flow: it cuts across all four models
   -->
 
-  <!-- Product → Behavioral (green) - main flow -->
-  <path d="M220,90 C440,90 440,120 720,120 L720,148 C440,148 440,118 220,118 Z"
+  <!-- Product -> Behavioral (green) -->
+  <path d="M220,90 C440,90 440,116 720,116 L720,148 C440,148 440,140 220,140 Z"
         fill="#27ae60" opacity="0.35"/>
 
-  <!-- Product → Policy (purple) - secondary flow -->
-  <path d="M220,118 C440,118 440,276 720,276 L720,290 C440,290 440,140 220,140 Z"
-        fill="#8e44ad" opacity="0.25"/>
-
-  <!-- Design → Experience (teal) - full flow -->
-  <path d="M220,180 C440,180 440,170 720,170 L720,205 C440,205 440,240 220,240 Z"
+  <!-- Design -> Experience (teal) -->
+  <path d="M220,180 C440,180 440,164 720,164 L720,196 C440,196 440,240 220,240 Z"
         fill="#16a085" opacity="0.35"/>
 
-  <!-- Engineering → Operational (orange) - main flow -->
-  <path d="M220,275 C440,275 440,224 720,224 L720,256 C440,256 440,305 220,305 Z"
+  <!-- Engineering -> Runtime (orange) - main flow -->
+  <path d="M220,275 C440,275 440,212 720,212 L720,244 C440,244 440,312 220,312 Z"
         fill="#e67e22" opacity="0.35"/>
 
-  <!-- Engineering → Policy (purple) - secondary flow -->
-  <path d="M220,305 C440,305 440,290 720,290 L720,308 C440,308 440,335 220,335 Z"
+  <!-- Engineering -> Operations (purple) - secondary flow -->
+  <path d="M220,312 C440,312 440,262 720,262 L720,290 C440,290 440,335 220,335 Z"
         fill="#8e44ad" opacity="0.25"/>
 
 </svg>

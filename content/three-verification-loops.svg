@@ -63,7 +63,7 @@
 
   <!-- Loop label -->
   <text x="480" y="76" text-anchor="middle" font-size="10" font-weight="600" fill="#e67e22">Eval set</text>
-  <text x="480" y="90" text-anchor="middle" font-size="9" fill="#d35400">(EM + Ops + Policy)</text>
+  <text x="480" y="90" text-anchor="middle" font-size="9" fill="#d35400">(all five models)</text>
 
   <!-- Input (above-left) -->
   <text x="405" y="28" font-size="9" fill="#566573">Input:</text>
