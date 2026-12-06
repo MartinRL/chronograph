@@ -42,10 +42,24 @@ export default ((opts?: Partial<ContentMetaOptions>) => {
         segments.push(<span>{displayedTime}</span>)
       }
 
+      // an updated article keeps its original date, with the update date on a line below
+      const { created, modified } = fileData.dates ?? {}
+      const updated =
+        created && modified && modified.toDateString() !== created.toDateString()
+          ? modified
+          : undefined
+
       return (
-        <p show-comma={options.showComma} class={classNames(displayClass, "content-meta")}>
-          {segments}
-        </p>
+        <>
+          <p show-comma={options.showComma} class={classNames(displayClass, "content-meta")}>
+            {segments}
+          </p>
+          {updated && (
+            <p class={classNames(displayClass, "content-meta", "content-meta-updated")}>
+              Updated <Date date={updated} locale={cfg.locale} />
+            </p>
+          )}
+        </>
       )
     } else {
       return null

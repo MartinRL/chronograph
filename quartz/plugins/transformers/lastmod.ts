@@ -92,6 +92,9 @@ export const CreatedModifiedDate: QuartzTransformerPlugin<Partial<Options>> = (u
               }
             }
 
+            // a page with no creation date of its own falls back to its modified date
+            created ||= modified
+
             file.data.dates = {
               created: coerceDate(fp, created),
               modified: coerceDate(fp, modified),
