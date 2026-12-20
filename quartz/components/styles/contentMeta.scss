@@ -2,9 +2,16 @@
   margin-top: 0;
   color: var(--darkgray);
 
+  // the original publication date leads the line
+  &:not(.content-meta-updated) > time {
+    color: var(--dark);
+    font-weight: 600;
+  }
+
+  // the update date is a footnote to it
   &.content-meta-updated {
     margin-top: -0.75rem;
-    font-size: 0.9rem;
+    font-size: 0.75rem;
   }
 
   &[show-comma="true"] {
