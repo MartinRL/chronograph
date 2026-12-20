@@ -2,7 +2,9 @@
 title: "The Screens Left the Repo, and Nothing Replaced Them"
 description: "Part one moved generated code inside the compiler. This time there is no generated code at all: the UI is the spec, interpreted at request time."
 created: 2026-08-23
-status: draft
+status: published
+venue: chronograph
+published: https://chronograph.rosenlidholm.se/the-screens-left-the-repo
 ---
 
 # The Screens Left the Repo, and Nothing Replaced Them
@@ -81,9 +83,11 @@ Read what is stated: this surface exists during the `started` phase, for the hos
 
 — and the sanctioned visual vocabulary as DTCG design tokens transcribed from the live stylesheet. Who sees what, when, in what order, under what name, in which palette: judgment as data. How it is laid out: someone else's job. Whose, is the interesting part.
 
-> [!todo] Visual: same spec, two screens
-> Screenshot pair (preferred) or abstract wireframe pair of the host and player round-results screens as the interpreter materializes them from the YAML above: the same `Round scores` view composed twice, host with the two pacing commands, player with none; primary prominent, secondary quieter, on-demand behind disclosure.
-> Caption must say this is *one possible materialization*; the geometry belongs to the interpreter, not the spec. Real screenshots keep the "no geometry in the spec" doctrine intact; a wireframe risks reading as layout the spec supposedly contains.
+%%
+TODO Visual: same spec, two screens
+Screenshot pair (preferred) or abstract wireframe pair of the host and player round-results screens as the interpreter materializes them from the YAML above: the same `Round scores` view composed twice, host with the two pacing commands, player with none; primary prominent, secondary quieter, on-demand behind disclosure.
+Caption must say this is *one possible materialization*; the geometry belongs to the interpreter, not the spec. Real screenshots keep the "no geometry in the spec" doctrine intact; a wireframe risks reading as layout the spec supposedly contains.
+%%
 
 ## Generate, or interpret
 
