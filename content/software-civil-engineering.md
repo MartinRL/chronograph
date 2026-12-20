@@ -2,14 +2,14 @@
 title: "Software Civil Engineering"
 description: "From Craft to Discipline: Why Agentic AI Demands the Professionalization of Software Production"
 created: 2026-03-22
-updated: 2026-12-04
+updated: 2026-12-20
 ---
 
 # Software Civil Engineering
 
 ## From Craft to Discipline: Why Agentic AI Demands the Professionalization of Software Production
 
-<small>*Updated Dec 04, 2026: the four specification layers of the original are now five models.*</small>
+<small>*Updated Dec 20, 2026: civil engineering is a financial shape, too (the ferry and the bridge, Section 2.3). Dec 04, 2026: the four specification layers of the original are now five models.*</small>
 
 ---
 
@@ -27,6 +27,7 @@ updated: 2026-12-04
 - This is the shift from **human in the loop** (micro-managing) to **human on the loop** (managing).
 - **Agentic AI is the forcing function** for this professionalization: the competitive pressure it creates makes the transformation economically inevitable, not merely desirable.
 - Civil engineering's six pillars (formal specification, material standards, codes, simulation, licensure, education) define the gap software must close.
+- Civil engineering is also a **financial shape**: capital committed up front against appraised volume, then a near-zero cost per use. A developer with an agent is a ferry with a bigger engine; a software factory is the bridge.
 - This transformation has precedent: **infrastructure provisioning** already moved from craft to engineering via Terraform's declarative lifecycle.
 - **Event Modeling** provides a specification language for product-level behavior that is both human-readable and machine-verifiable.
 - The **Decider pattern** makes Event Modeling specifications executable as pure functions, enabling simulation before implementation, just as structural analysis proves a design before construction.
@@ -111,7 +112,35 @@ This is not an argument that software development is *inferior* to civil enginee
 >
 > — Ian Bull \[13\]
 
-### 2.3 The infrastructure precedent
+### 2.3 The financial shape: the ferry and the bridge
+
+The six pillars describe how civil engineering is practiced. They leave out what the practice answers to. Arthur Wellington opened his 1887 treatise on where to lay a railway by defining the discipline through its ledger:
+
+> It would be well if engineering were less generally thought of, and even defined, as the art of constructing. In a certain important sense it is rather the art of not constructing; or, to define it rudely but not inaptly, it is the art of doing that well with one dollar, which any bungler can do with two after a fashion.
+>
+> — Arthur M. Wellington \[34\]
+
+Engineers did not borrow this economics from a finance department. They built it. In 1844 Jules Dupuit, an engineer of the French Corps des Ponts et Chaussées, worked out what a bridge is worth to the people who cross it and what toll would repay its upkeep and capital; economists now call his measure consumer surplus \[35\]. The benefit-cost test entered law through engineering works: since 1936 the United States has built flood control "if the benefits to whomsoever they may accrue are in excess of the estimated costs" \[36\]. Today an accredited civil engineering curriculum must cover engineering economics \[43\], and the first licensing exam examines it: time value of money, fixed and variable cost, break-even, benefit-cost and life-cycle analysis \[37\].
+
+Consider the oldest choice in the profession: the ferry or the bridge.
+
+A ferry sells crossings and pays for each one in crew, fuel and hull. It is cheap to start, and its costs follow its traffic: when traffic doubles, the operator buys another vessel and hires another crew. A bridge sells the same crossing from the opposite ledger. Nearly all of its cost is paid before the first car, and the next crossing costs almost nothing. The Öresund Bridge was built for DKK 30 billion on loans guaranteed by the two states and repaid by its users. In 2025 it carried eight million vehicles, and its operating costs were DKK 310 million against DKK 1,861 million in road revenue \[38\]. The car ferry between Limhamn and Dragør closed eight months before the bridge opened; the catamarans between Malmö and Copenhagen made their last trip two years after.
+
+![Total cost against crossings for a ferry and a bridge, with the break-even point](ferry-vs-bridge-break-even.svg)
+
+*A ferry's cost follows its traffic. A bridge's cost is paid before the first crossing, and past break-even every further crossing widens the gap.*
+
+Give the ferryman a bigger engine and he crosses faster. He is still paid by the crossing. That is the developer with a coding agent who goes from customer to customer and project to project: a tradesman whose shed has filled with power tools. Construction has run this experiment. The pneumatic nail gun raised a framing crew's daily output by more than half, and value added per worker in US construction was still about 40 percent lower in 2020 than in 1970 \[39\]. Better tools in every hand did not prevent it. The service ledger in software reads the same way. Over ten years Accenture's revenue grew 2.13 times and its headcount 2.12 times; revenue per employee moved from $90,600 to $91,100 \[40\]. Computer services firms keep about a quarter of their revenue as gross margin. Software product firms keep about 70 percent \[41\].
+
+A software factory is the bridge. Its cost is paid up front, in the specification languages, the generators and the harness, and what crosses it afterwards, the next slice or the next system, costs little more than the decision about what it should mean. This is the financial content of the gap between 10% and 10×. A faster ferry is an operating improvement. A bridge is a capital asset.
+
+The software bridge also has better economics than the one across the Sound. The Öresund link is due to be paid for by 2050, fifty years after it opened \[38\]. The factory I know best took about six months to build, and the gains since have been large. And where a bridge serves one crossing, a factory serves every system that fits its architecture.
+
+A bridge is only right where the traffic is. The ferries between Helsingborg and Helsingør still carry more than six million passengers a year, and for a crossing made once a boat is the correct answer: prototypes, spikes and one-off rewrites belong on the ferry. The investment also carries a risk that someone must appraise. Road traffic on the Öresund Bridge ran below forecast in its first years, and the repayment date moved out before the traffic caught up \[38\]. Making that appraisal is part of the engineer's job, and it is where software is least prepared. Barry Boehm and Kevin Sullivan found software designers making their decisions "in an economics-independent 'Flatland'"; of sixteen books on software architecture and object-oriented design, two had the word cost in the index \[42\]. The curriculum guidelines for software engineering give engineering economics 8 of 467 core hours, and the accreditation criteria for software programs do not name it at all \[43\]. I have argued elsewhere that [AI-native is a financial shape, not a tooling choice](https://chronograph.rosenlidholm.se/ai-native-is-a-financial-shape). So is civil engineering.
+
+A bridge that stands is half the design. The other half is that its crossings repay it.
+
+### 2.4 The infrastructure precedent
 
 Yet this transformation from craft to engineering is not without precedent in the software domain. Infrastructure provisioning has already undergone exactly this journey.
 
@@ -488,6 +517,7 @@ In a Software Civil Engineering organization, the most valuable human capabiliti
 - **Provider knowledge**: understanding the properties and limitations of technical substrates (databases, frameworks, infrastructure) becomes a form of materials science
 - **Experience specification**: defining interaction flows, accessibility requirements, and cognitive load budgets with sufficient formality to be testable; the ability to distinguish habitable from merely functional
 - **Verification design**: constructing eval systems that reliably catch specification violations becomes the quality function
+- **Engineering economy**: appraising what to build as an investment, in fixed against variable cost, break-even volume and life-cycle cost. Civil engineers are examined in it; most software training leaves it out (Section 2.3)
 
 ### 8.2 What becomes less valuable
 
@@ -577,6 +607,8 @@ This absence of accountability is not merely an institutional oversight; it refl
 >
 > — Geoffrey Huntley \[11\]
 
+The profession has tried once. From 2013 the US licensing body offered a Principles and Practice of Engineering exam in software engineering. Eighty-one candidates sat it in five administrations, and it was discontinued after April 2019 \[44\].
+
 Without a liability framework, Software Civil Engineering lacks the accountability mechanism that forces rigor in other engineering disciplines.
 
 **Consequence if unresolved:** Organizations may adopt formal specification practices for productivity reasons but lack the external forcing function that prevents corners from being cut. Quality becomes optional rather than legally mandated.
@@ -584,6 +616,8 @@ Without a liability framework, Software Civil Engineering lacks the accountabili
 ### 10.2 Formal education and credentialing
 
 Civil engineers undergo standardized, accredited education with examined competency requirements. Software engineering education is fragmented, inconsistent, and often disconnected from professional practice. If specification skills become the core competency, there is no established pathway for developing and certifying them.
+
+The accreditation criteria show the distance. A civil engineering curriculum must include engineering economics; the criteria for software programs do not mention economics, cost or business \[43\].
 
 **Consequence if unresolved:** Specification quality will vary wildly between organizations and individuals, with no reliable signal of competence. Hiring and team formation become guesswork.
 
@@ -678,3 +712,25 @@ The bridges will not fall because they were designed not to.
 \[32\] H. Chase, "Introducing ambient agents," LangChain Blog, January 2025. https://www.langchain.com/blog/introducing-ambient-agents. Defines ambient agents as agents that act on event streams rather than on chat messages, and names three human-in-the-loop patterns: notify, question, and review.
 
 \[33\] I. Vanagas, "Analytics has changed. Here's what to do about it," PostHog Newsletter, November 2026. https://posthog.com/newsletter/analytics-changed. Describes proactive analytics agents that work over product data with defined skills and output formats, and reports how little recorded usage data people ever open.
+
+\[34\] A.M. Wellington, *The Economic Theory of the Location of Railways*, revised and enlarged edition, Engineering News, 1887, p. 1. https://archive.org/details/economictheoryof00well. Defines engineering by its economy on the first page of the standard treatise on railway location.
+
+\[35\] J. Dupuit, "De la mesure de l'utilité des travaux publics," *Annales des ponts et chaussées*, 1844; English translation by R.H. Barback, "On the Measurement of the Utility of Public Works," *International Economic Papers*, no. 2, 1952. A bridge engineer measures the utility of a bridge and its toll, introducing what Alfred Marshall later named consumer surplus.
+
+\[36\] Flood Control Act of 1936, ch. 688, § 1, 49 Stat. 1570, codified at 33 U.S.C. 701a. https://www.law.cornell.edu/uscode/text/33/701a. Writes the benefit-cost test into US law for federal flood-control works.
+
+\[37\] NCEES, "Fundamentals of Engineering (FE) Civil CBT Exam Specifications," effective July 2020. https://ncees.org/wp-content/uploads/2022/09/FE-Civil-CBT-specs-1.pdf. Engineering Economics is a named section of the first licensing exam: 5 to 8 of 110 questions.
+
+\[38\] Øresundsbro Konsortiet, "Financing" and "Traffic statistics," oresundsbron.com, and annual results for 2025. https://www.oresundsbron.com/en/about-oresundsbron/about-us/financing. Construction cost, user-repaid loans, traffic, revenue and operating costs. The early traffic shortfall is documented in Global Infrastructure Hub, "Øresund Fixed Link" case study. https://cdn.gihub.org/umbraco/media/3267/oeresund-fixed-link-case-study-report.pdf
+
+\[39\] A. Goolsbee and C. Syverson, "The Strange and Awful Path of Productivity in the U.S. Construction Sector," NBER Working Paper 30845, 2023. https://www.nber.org/papers/w30845. Value added per worker in US construction fell about 40 percent between 1970 and 2020. Framing output per day with the pneumatic nail gun: H.J. Lipscomb et al., *New Solutions*, vol. 23, no. 4, 2013, citing Haas et al.
+
+\[40\] Accenture plc, Form 10-K for fiscal 2016 and for fiscal 2026, sec.gov. https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/acn-20260831.htm. Total revenues of $34.8 billion with approximately 384,000 employees in 2016, and $74.2 billion with approximately 814,000 in 2026. The comparison was first drawn by Trefis, "Claude Won't Kill Accenture. Flat $91,100 Per Worker Might," December 14, 2026.
+
+\[41\] A. Damodaran, "Margins by Sector (US)," NYU Stern, January 2026. https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html. Gross margin of 71.7 percent for system and application software against 24.3 percent for computer services.
+
+\[42\] B.W. Boehm and K.J. Sullivan, "Software Economics," University of Virginia technical report, December 1999; the full-length version of "Software Economics: A Roadmap," *The Future of Software Engineering*, ICSE 2000. Argues that software design decisions are made without a link to value creation.
+
+\[43\] ABET, "Criteria for Accrediting Engineering Programs, 2025-2026," program criteria for civil and for software engineering. https://www.abet.org/accreditation/accreditation-criteria/criteria-for-accrediting-engineering-programs-2025-2026/. Core hours for engineering economics: IEEE Computer Society and ACM, "Software Engineering 2014: Curriculum Guidelines for Undergraduate Degree Programs in Software Engineering."
+
+\[44\] NCEES, "NCEES discontinuing PE Software Engineering exam," March 13, 2018. https://ncees.org/ncees-discontinuing-pe-software-engineering-exam/. Eighty-one candidates in five administrations between 2013 and 2018.

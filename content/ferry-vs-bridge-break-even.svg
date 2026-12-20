@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+  <defs>
+    <style>
+      text { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+      .axis-label { font-size: 13px; fill: #2c3e50; }
+      .curve-label { font-size: 13px; font-weight: 600; }
+      .curve-sub { font-size: 11px; fill: #2c3e50; }
+      .zone-label { font-size: 12px; fill: #2c3e50; }
+      .annotation { font-size: 12px; font-weight: 600; }
+    </style>
+  </defs>
+
+  <g transform="translate(80, 40)">
+    <!-- Zone below break-even: the ferry is cheaper -->
+    <polygon points="0,290 0,150 315,132.5" fill="#d32f2f" opacity="0.08"/>
+    <!-- Zone past break-even: the bridge is cheaper -->
+    <polygon points="315,132.5 540,20 540,120" fill="#2e7d32" opacity="0.14"/>
+
+    <!-- Axes -->
+    <line x1="0" y1="290" x2="560" y2="290" stroke="#2c3e50" stroke-width="1.5"/>
+    <line x1="0" y1="0" x2="0" y2="290" stroke="#2c3e50" stroke-width="1.5"/>
+    <text transform="translate(-28,145) rotate(-90)" text-anchor="middle" class="axis-label">Total cost</text>
+    <text x="280" y="345" text-anchor="middle" class="axis-label">Crossings: features, slices, systems</text>
+
+    <!-- Ferry: cost follows traffic -->
+    <line x1="0" y1="290" x2="540" y2="20" stroke="#d32f2f" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="552" y="18" class="curve-label" fill="#d32f2f">Ferry</text>
+    <text x="552" y="34" class="curve-sub">developers with agents,</text>
+    <text x="552" y="48" class="curve-sub">paid by the crossing</text>
+
+    <!-- Bridge: capital first, then almost flat -->
+    <line x1="0" y1="290" x2="0" y2="150" stroke="#2e7d32" stroke-width="5" stroke-linecap="round"/>
+    <line x1="0" y1="150" x2="540" y2="120" stroke="#2e7d32" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="0" cy="150" r="5" fill="#2e7d32"/>
+    <text x="552" y="116" class="curve-label" fill="#2e7d32">Bridge</text>
+    <text x="552" y="132" class="curve-sub">the software factory,</text>
+    <text x="552" y="146" class="curve-sub">paid up front</text>
+
+    <!-- Annotations -->
+    <text x="12" y="134" class="annotation" fill="#2e7d32">paid before the first crossing</text>
+    <text x="14" y="196" class="zone-label">the ferry is</text>
+    <text x="14" y="212" class="zone-label">cheaper here</text>
+    <text x="532" y="86" text-anchor="end" class="zone-label">the gap widens</text>
+    <text x="532" y="102" text-anchor="end" class="zone-label">with every crossing</text>
+
+    <!-- Break-even -->
+    <line x1="315" y1="132.5" x2="315" y2="290" stroke="#1565c0" stroke-width="1.5" stroke-dasharray="5,4"/>
+    <circle cx="315" cy="132.5" r="5.5" fill="#1565c0"/>
+    <text x="315" y="310" text-anchor="middle" class="annotation" fill="#1565c0">break-even</text>
+  </g>
+</svg>
