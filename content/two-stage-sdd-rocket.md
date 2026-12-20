@@ -10,7 +10,7 @@ published: https://chronograph.rosenlidholm.se/two-stage-sdd-rocket
 
 # The Two-Stage Rocket Fills the Hole the Thought-Leaders Identified
 
-*Updated 2026-12-13: stage two now says plainly that the agent decides nothing; the decisions are made in the spec.*
+<small>*Updated 2026-12-13: stage two now says plainly that the agent decides nothing; the decisions are made in the spec.*</small>
 
 ![The two-stage rocket: stage one carries the structure, stage two carries the residual](two-stage_rocket_sdd.jpeg)
 

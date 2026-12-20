@@ -9,7 +9,7 @@ updated: 2026-12-04
 
 ## From Craft to Discipline: Why Agentic AI Demands the Professionalization of Software Production
 
-*Updated 2026-12-04: the four specification layers of the original are now five models.*
+<small>*Updated 2026-12-04: the four specification layers of the original are now five models.*</small>
 
 ---
 
@@ -46,7 +46,9 @@ But it caps the gains of agentic engineering at incremental improvement: the dif
 
 This article addresses industrialized software production: systems where reliability, auditability, and long-term maintainability are non-negotiable. Exploratory prototypes, R&D spikes, and one-off scripts have different economics and different constraints.
 
-> "AI does not remove the need for careful engineering. On the contrary, it punishes the absence of it." — Juliette van der Laarse \[12\]
+> AI does not remove the need for careful engineering. On the contrary, it punishes the absence of it.
+>
+> — Juliette van der Laarse \[12\]
 
 Agentic software engineering (the delegation of implementation tasks to autonomous AI agents \[3\]) already works in craft environments. Developers use LLM-based tools to generate code, refactor modules, and accelerate routine tasks. But agents operating on informal specifications, implicit conventions, and craft knowledge stored in practitioners' heads rather than in artifacts hit a ceiling quickly: they can assist artisans, but they cannot reliably replace the artisanship. When design decisions, domain heuristics, and quality criteria exist only in the minds of experienced developers, there is nothing stable for an agent to build upon. Scaling from copilot-level assistance to autonomous, end-to-end product delivery requires a substrate that agents can operate on: specifications formal enough to be unambiguous, verification criteria objective enough to be machine-evaluable, and architectural constraints explicit enough to be enforceable without human judgment.
 
@@ -54,7 +56,9 @@ The implication: **the difference between modest and transformational productivi
 
 The vocabulary for this shift already exists, borrowed from autonomous systems design: **human in the loop** vs **human on the loop** \[24\]. A developer who reviews every line an AI agent produces is in the loop: they micro-manage agents, approving each artifact before it can proceed. A team that defines formal specifications, sets verification criteria, and monitors outcomes while agents execute independently is on the loop: they manage the engineering process, not each individual action, just as a foreman who commissions blueprints and dispatches inspectors can coordinate hundreds of workers precisely because they do not inspect each brick. Moving from "in" to "on" is the 10% → 10× transition, and it requires the same thing in software that it required in civil engineering: a specification and verification infrastructure that replaces micro-management with management.
 
-> "The 'in the loop' way is to fix the artefact… The 'on the loop' way is to change the harness that produced it." — Kief Morris \[24\]
+> The 'in the loop' way is to fix the artefact… The 'on the loop' way is to change the harness that produced it.
+>
+> — Kief Morris \[24\]
 
 ![Human in the Loop vs. Human on the Loop](human-in-on-loop.svg)
 *From micro-managing agents to managing the engineering process.*
@@ -103,7 +107,9 @@ Mapped against these pillars, software development's disciplinary immaturity bec
 
 This is not an argument that software development is *inferior* to civil engineering. It is an observation that software development lacks the institutional and methodological infrastructure that would allow autonomous agents to operate at industrial scale. Software's freedom from physical constraints is precisely what makes formal specification essential: there are no material properties to catch design errors; only the specification stands between intent and defect. AI agents can already assist craft practitioners, but scaling from copilot to autonomous production requires the formalized substrate that engineering disciplines provide.
 
-> "The architectural sins that a human team could tolerate — the hidden coupling, the undocumented side effects, the modules that only make sense if you know the history — are fatal to AI-assisted development." — Ian Bull \[13\]
+> The architectural sins that a human team could tolerate — the hidden coupling, the undocumented side effects, the modules that only make sense if you know the history — are fatal to AI-assisted development.
+>
+> — Ian Bull \[13\]
 
 ### 2.3 The infrastructure precedent
 
@@ -111,7 +117,9 @@ Yet this transformation from craft to engineering is not without precedent in th
 
 A decade ago, provisioning a server was craft work: manual, unreproducible, and dependent on individual knowledge. Reliability engineering named the problem: servers were "pets," individually maintained, and irreplaceable.
 
-> "Pets are servers you name and nurse back to health. Cattle are numbered and replaced." — Bill Baker
+> Pets are servers you name and nurse back to health. Cattle are numbered and replaced.
+>
+> — Bill Baker
 
 Handcrafted code is the same: individually authored, intimately understood by its creator, and painful to lose. The shift from pets to cattle required making infrastructure reproducible by specification rather than by hand. Configuration management tools (Ansible, Chef, Puppet) codified the steps imperatively, but remained sequences of instructions rather than engineering specifications. The decisive shift came with Terraform and the Infrastructure as Code (IaC) paradigm \[9\], where engineers began declaring *what* the infrastructure should be rather than *how* to provision it. This introduced the elements of a genuine engineering discipline:
 
@@ -136,7 +144,9 @@ The parallel to the six civil engineering pillars is not accidental. This transf
 
 Formal methods in software (Z-notation, B-method, TLA+) succeeded in safety-critical domains but failed to reach mainstream adoption, not because the concept was wrong but because the interface was \[6\]. These approaches required mathematical sophistication that most practitioners lacked and produced specifications that domain experts could not read. The specification language was divorced from both the problem domain and the implementation domain.
 
-> "The craft has always been figuring out *what* code to write. Any given software problem has dozens of potential solutions, each with their own tradeoffs." — Simon Willison \[14\]
+> The craft has always been figuring out *what* code to write. Any given software problem has dozens of potential solutions, each with their own tradeoffs.
+>
+> — Simon Willison \[14\]
 
 Spec-Driven Development (SDD) addresses this by making the specification the primary artifact from which implementation flows. The specification is not documentation *about* the system; it *is* the system definition \[7\].
 
@@ -164,7 +174,9 @@ The intuition is familiar to anyone who has handled a LEGO brick. LEGO pieces ar
 
 *Each vertical slice is an independently verifiable Given-When-Then contract.*
 
-Event Modeling provides a second critical property: **information completeness**. For every field displayed in a view, the model requires a traceable path backward through events to the command where that data originally entered the system. If a view shows data that no event carries, and no command ever captured, the specification has a gap: a "made-up fact," in Adam Dymitruk's framing. This is verifiable at design time by following information flow across the blueprint; tooling can automate it through field-by-field mapping, flagging missing connections before a single line of code is written. As the Event Modeling specification puts it: "All information has to have an origin and a destination. Events must facilitate this transition and hold the necessary fields to do so."
+Event Modeling provides a second critical property: **information completeness**. For every field displayed in a view, the model requires a traceable path backward through events to the command where that data originally entered the system. If a view shows data that no event carries, and no command ever captured, the specification has a gap: a "made-up fact," in Adam Dymitruk's framing. This is verifiable at design time by following information flow across the blueprint; tooling can automate it through field-by-field mapping, flagging missing connections before a single line of code is written. As the Event Modeling specification puts it:
+
+> All information has to have an origin and a destination. Events must facilitate this transition and hold the necessary fields to do so.
 
 This is the blueprint completeness check that civil engineering demands. In structural engineering, a blueprint is reviewed for completeness before construction begins; no load path may be left unresolved. Information completeness performs the same function for behavioral specifications. For agent-driven development, the implication is direct: an AI agent implementing a slice will never discover mid-implementation that a view requires data no event captures. The specification gap surfaces at design time, not during coding, eliminating an entire category of rework that plagues informal specifications, where the question "where does this data come from?" typically surfaces only during implementation.
 
@@ -189,7 +201,7 @@ These gaps must be filled for the engineering analogy to hold.
 
 Terraform operates at the *infrastructure* level: it specifies resources, not behavior. Lifting the abstraction to the product level produces something fundamentally different:
 
-> "I want a scholarly publishing system where a publisher can submit an article, a compliance check verifies funder mandates automatically, and a dashboard shows status in real time — with max 200ms latency, SOC2-compliant, scalable to 50,000 active publications."
+> I want a scholarly publishing system where a publisher can submit an article, a compliance check verifies funder mandates automatically, and a dashboard shows status in real time — with max 200ms latency, SOC2-compliant, scalable to 50,000 active publications.
 
 This declaration spans behavior, constraints, and runtime requirements simultaneously. The specification lives at the product level, and the "engine" (AI agents, human developers, or a hybrid) realizes it.
 
@@ -481,7 +493,9 @@ In a Software Civil Engineering organization, the most valuable human capabiliti
 
 - **Individual coding virtuosity**: as agents improve, the ability to write elegant, performant code becomes less differentiating. The quality that matters shifts from implementation craft to specification precision.
 
-> "Coding via agents requires more rigor, more structure, more code quality, not less." — Adam Tornhill \[15\]
+> Coding via agents requires more rigor, more structure, more code quality, not less.
+>
+> — Adam Tornhill \[15\]
 
 - **Implicit technical knowledge**: the senior developer who "just knows" that a certain pattern will cause problems is increasingly supplemented by externalized constraint libraries and adversarial verification agents. The knowledge is preserved; the medium shifts progressively from human memory to formal artifact, though Section 10.4 acknowledges that some emergent judgment may resist full formalization.
 
@@ -527,13 +541,17 @@ That said, "not catastrophe" does not mean "without severe consequences." Scandi
 
 These are not outliers. Bent Flyvbjerg's study of over 16,000 projects across 136 countries reveals that IT projects carry the worst cost-overrun distribution of any project type, with an average overrun of 447% \[23\]. Only 0.5% of megaprojects hit all three targets: budget, schedule, and benefits. Flyvbjerg's prescription is "Think slow, act fast" \[23\]: invest heavily in planning, where iteration is cheap, then execute rapidly to minimize exposure to disruption. The Decider pattern (Section 4.3) operationalizes this prescription: pure-function simulation is the mechanism that makes planning-phase iteration cheap, transforming "think slow" from an aspiration into an engineering capability. This is, in essence, the Specify → Plan → Verify lifecycle applied at the project level. His companion insight, that modular projects dramatically outperform monolithic ones, maps directly to Event Modeling's independently verifiable slices: big things made from small, composable things; LEGO bricks rather than jigsaw pieces.
 
-> "Think slow, act fast. That's the secret of success." — Bent Flyvbjerg \[23\]
+> Think slow, act fast. That's the secret of success.
+>
+> — Bent Flyvbjerg \[23\]
 
 ![Two Paths to Professionalization](two-paths-to-professionalization.svg)
 
 *Different triggers, different timescales, same outcome.*
 
-> "The implementation itself can be replaced module by module in a few hours, keeping the design ideas and tests that define its behaviours. \[…\] We've just moved up a level." — Adrian Cockcroft \[16\]
+> The implementation itself can be replaced module by module in a few hours, keeping the design ideas and tests that define its behaviours. \[…\] We've just moved up a level.
+>
+> — Adrian Cockcroft \[16\]
 
 ### 9.2 The individual organization path
 
@@ -555,7 +573,9 @@ Civil engineering assigns personal legal liability to named engineers. Software 
 
 This absence of accountability is not merely an institutional oversight; it reflects a deeper cultural assumption that software production does not warrant the same professional rigor as other engineering disciplines. Consider the contrast: search "can I be a software developer" and the top results assure you that anyone can, with minimal barriers to entry. Search "can I be a civil engineer" and you encounter years of formal education, licensing requirements, and professional accountability. If a firm contracted to build a bridge delivers a structure that collapses, legal liability follows. No such accountability exists for the firms building the digital infrastructure on which society increasingly depends. As Geoffrey Huntley puts it:
 
-> "I fully believe that software engineering should be a licensed profession. \[…\] If you work at a company that's contracted to build a bridge, if that bridge collapses, then that company should get liability." — Geoffrey Huntley \[11\]
+> I fully believe that software engineering should be a licensed profession. \[…\] If you work at a company that's contracted to build a bridge, if that bridge collapses, then that company should get liability.
+>
+> — Geoffrey Huntley \[11\]
 
 Without a liability framework, Software Civil Engineering lacks the accountability mechanism that forces rigor in other engineering disciplines.
 
