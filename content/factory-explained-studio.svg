@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 606" role="img" aria-label="Six drawings of what the modelling studio does. Model: slices on a timeline, at four zoom levels. Check: every field needs an origin, and a view field with none is marked with a finding. Ask: a question in plain words gets a verdict, the slice where it is decided, the rule and the example. Release: draft, ready, release, judged and approved before an unattended build. See the change: a page before and after, with the changes ringed and said in words. Watch and count: the model against production, statements derived against written, and the agent's cost per finished slice.">
+<defs>
+<pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16,0 L0,0 L0,16" fill="none" stroke="#e4dccb" stroke-width="0.5"/></pattern>
+<pattern id="hatch-ink" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#1c2b3a" stroke-width="1" stroke-opacity="0.38"/></pattern>
+<marker id="arrow-ink" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M2,1.5 L8,5 L2,8.5" fill="none" stroke="#1c2b3a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<pattern id="hatch-soft" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#5d6b7a" stroke-width="1" stroke-opacity="0.38"/></pattern>
+<marker id="arrow-soft" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M2,1.5 L8,5 L2,8.5" fill="none" stroke="#5d6b7a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<pattern id="hatch-faint" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#a9b1ba" stroke-width="1" stroke-opacity="0.38"/></pattern>
+<marker id="arrow-faint" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M2,1.5 L8,5 L2,8.5" fill="none" stroke="#a9b1ba" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<pattern id="hatch-blue" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#1f5f8b" stroke-width="1" stroke-opacity="0.38"/></pattern>
+<marker id="arrow-blue" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M2,1.5 L8,5 L2,8.5" fill="none" stroke="#1f5f8b" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<pattern id="hatch-green" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#2c7a66" stroke-width="1" stroke-opacity="0.38"/></pattern>
+<marker id="arrow-green" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M2,1.5 L8,5 L2,8.5" fill="none" stroke="#2c7a66" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<pattern id="hatch-gold" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#9a6b12" stroke-width="1" stroke-opacity="0.38"/></pattern>
+<marker id="arrow-gold" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M2,1.5 L8,5 L2,8.5" fill="none" stroke="#9a6b12" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<pattern id="hatch-red" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#c2412a" stroke-width="1" stroke-opacity="0.38"/></pattern>
+<marker id="arrow-red" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M2,1.5 L8,5 L2,8.5" fill="none" stroke="#c2412a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="960" height="606" rx="6" fill="#f8f4ec"/>
+<rect width="960" height="606" rx="6" fill="url(#grid)" opacity="0.55"/>
+<path d="M12,21 L12,12 L21,12" fill="none" stroke="#a9b1ba" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M948,21 L948,12 L939,12" fill="none" stroke="#a9b1ba" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12,585 L12,594 L21,594" fill="none" stroke="#a9b1ba" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M948,585 L948,594 L939,594" fill="none" stroke="#a9b1ba" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="28" y="28" width="292" height="268" rx="2" fill="#fffdf9" stroke="#1c2b3a" stroke-width="1.2"/>
+<text x="44" y="60" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1c2b3a" font-weight="700">Model</text>
+<text x="44" y="78" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#5d6b7a" font-style="italic">Slices on a timeline, at four zoom levels</text>
+<path d="M44,90 L304,90" fill="none" stroke="#a9b1ba" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="44" y="106" width="80" height="100" rx="2" fill="#f8f4ec" stroke="#1c2b3a" stroke-width="1"/>
+<rect x="52" y="114" width="64" height="18" rx="2" fill="#1f5f8b" stroke="#1f5f8b" stroke-width="1.1"/>
+<text x="84" y="126.6" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" fill="#fffdf9" font-weight="600" text-anchor="middle">command</text>
+<rect x="52" y="137" width="64" height="18" rx="2" fill="#dce8f1" stroke="#1f5f8b" stroke-width="1.1"/>
+<text x="84" y="149.6" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" fill="#1f5f8b" font-weight="600" text-anchor="middle">event</text>
+<text x="84" y="198" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#5d6b7a" text-anchor="middle" letter-spacing="1.1">4 EXAMPLES</text>
+<text x="84" y="223" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#1c2b3a" text-anchor="middle" letter-spacing="1.1">STATE CHANGE</text>
+<rect x="134" y="106" width="80" height="100" rx="2" fill="#f8f4ec" stroke="#1c2b3a" stroke-width="1"/>
+<rect x="142" y="114" width="64" height="18" rx="2" fill="#dce8f1" stroke="#1f5f8b" stroke-width="1.1"/>
+<text x="174" y="126.6" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" fill="#1f5f8b" font-weight="600" text-anchor="middle">event</text>
+<rect x="142" y="137" width="64" height="18" rx="2" fill="#fffdf9" stroke="#1f5f8b" stroke-width="1.1"/>
+<text x="174" y="149.6" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" fill="#1f5f8b" font-weight="600" text-anchor="middle">view</text>
+<text x="174" y="198" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#5d6b7a" text-anchor="middle" letter-spacing="1.1">2 EXAMPLES</text>
+<text x="174" y="223" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#1c2b3a" text-anchor="middle" letter-spacing="1.1">STATE VIEW</text>
+<rect x="224" y="106" width="80" height="100" rx="2" fill="#f8f4ec" stroke="#1c2b3a" stroke-width="1"/>
+<rect x="232" y="114" width="64" height="18" rx="2" fill="#fffdf9" stroke="#1f5f8b" stroke-width="1.1"/>
+<text x="264" y="126.6" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" fill="#1f5f8b" font-weight="600" text-anchor="middle">view</text>
+<rect x="232" y="137" width="64" height="18" rx="2" fill="#1f5f8b" stroke="#1f5f8b" stroke-width="1.1"/>
+<text x="264" y="149.6" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" fill="#fffdf9" font-weight="600" text-anchor="middle">command</text>
+<rect x="232" y="160" width="64" height="18" rx="2" fill="#dce8f1" stroke="#1f5f8b" stroke-width="1.1"/>
+<text x="264" y="172.6" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" fill="#1f5f8b" font-weight="600" text-anchor="middle">event</text>
+<text x="264" y="198" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#5d6b7a" text-anchor="middle" letter-spacing="1.1">3 EXAMPLES</text>
+<text x="264" y="223" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#1c2b3a" text-anchor="middle" letter-spacing="1.1">AUTOMATION</text>
+<path d="M44,236 L304,236" fill="none" stroke="#1c2b3a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-ink)"/>
+<text x="304" y="250" font-family="Georgia, 'Times New Roman', serif" font-size="10" fill="#5d6b7a" font-style="italic" text-anchor="end">time</text>
+<text x="44" y="271" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#5d6b7a" letter-spacing="1.1">WORKSPACE</text>
+<text x="109" y="271" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#5d6b7a" letter-spacing="1.1">›</text>
+<text x="124" y="271" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#5d6b7a" letter-spacing="1.1">MODEL</text>
+<text x="163" y="271" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#5d6b7a" letter-spacing="1.1">›</text>
+<rect x="178" y="259" width="51.8" height="17" rx="1.5" fill="#1c2b3a"/>
+<text x="203.9" y="271" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#fffdf9" font-weight="700" text-anchor="middle" letter-spacing="1.1">SLICES</text>
+<text x="238" y="271" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#5d6b7a" letter-spacing="1.1">›</text>
+<text x="253" y="271" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#5d6b7a" letter-spacing="1.1">CARD</text>
+<rect x="334" y="28" width="292" height="268" rx="2" fill="#fffdf9" stroke="#1c2b3a" stroke-width="1.2"/>
+<text x="350" y="60" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1c2b3a" font-weight="700">Check</text>
+<text x="350" y="78" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#5d6b7a" font-style="italic">Every field needs an origin and a destination</text>
+<path d="M350,90 L610,90" fill="none" stroke="#a9b1ba" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="375" y="114" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#5d6b7a" text-anchor="middle" letter-spacing="1.1">SCREEN</text>
+<rect x="350" y="124" width="50" height="24" rx="2" fill="#fffdf9" stroke="#1c2b3a" stroke-width="1"/>
+<text x="375" y="140" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#1c2b3a" text-anchor="middle">title</text>
+<text x="445" y="114" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#5d6b7a" text-anchor="middle" letter-spacing="1.1">COMMAND</text>
+<rect x="420" y="124" width="50" height="24" rx="2" fill="#fffdf9" stroke="#1c2b3a" stroke-width="1"/>
+<text x="445" y="140" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#1c2b3a" text-anchor="middle">title</text>
+<text x="515" y="114" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#5d6b7a" text-anchor="middle" letter-spacing="1.1">EVENT</text>
+<rect x="490" y="124" width="50" height="24" rx="2" fill="#fffdf9" stroke="#1c2b3a" stroke-width="1"/>
+<text x="515" y="140" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#1c2b3a" text-anchor="middle">title</text>
+<text x="585" y="114" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#5d6b7a" text-anchor="middle" letter-spacing="1.1">VIEW</text>
+<rect x="560" y="124" width="50" height="24" rx="2" fill="#fffdf9" stroke="#1c2b3a" stroke-width="1"/>
+<text x="585" y="140" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#1c2b3a" text-anchor="middle">title</text>
+<path d="M400,136 L418,136" fill="none" stroke="#1c2b3a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-ink)"/>
+<path d="M470,136 L488,136" fill="none" stroke="#1c2b3a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-ink)"/>
+<path d="M540,136 L558,136" fill="none" stroke="#1c2b3a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-ink)"/>
+<rect x="490" y="162" width="50" height="24" rx="2" fill="#fffdf9" stroke="#c2412a" stroke-width="1.2" stroke-dasharray="3,3"/>
+<text x="515" y="178.5" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#c2412a" font-weight="700" text-anchor="middle">?</text>
+<path d="M540,174 L559,174" fill="none" stroke="#c2412a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3,3"/>
+<rect x="560" y="162" width="50" height="24" rx="2" fill="#f7e1da" stroke="#c2412a" stroke-width="1.2"/>
+<text x="585" y="178" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#1c2b3a" text-anchor="middle">dueDate</text>
+<text x="350" y="178" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" fill="#c2412a" font-style="italic">where does it come from?</text>
+<rect x="350" y="202" width="260" height="54" rx="2" fill="#f7e1da" stroke="#c2412a" stroke-width="1"/>
+<rect x="360" y="211" width="58.1" height="17" rx="1.5" fill="#c2412a"/>
+<text x="389.05" y="223" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#fffdf9" font-weight="700" text-anchor="middle" letter-spacing="1.1">FINDING</text>
+<text x="360" y="246" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#1c2b3a">The view shows dueDate, and no event carries it.</text>
+<circle cx="357" cy="274" r="7" fill="#f4e8cc" stroke="#9a6b12" stroke-width="1.2"/>
+<path d="M353.8,274.2 L356.2,276.8 L360.4,271.4" fill="none" stroke="#9a6b12" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="372" y="278" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" fill="#9a6b12" font-style="italic">judged as you model, by a proved checker</text>
+<rect x="640" y="28" width="292" height="268" rx="2" fill="#fffdf9" stroke="#1c2b3a" stroke-width="1.2"/>
+<text x="656" y="60" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1c2b3a" font-weight="700">Ask</text>
+<text x="656" y="78" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#5d6b7a" font-style="italic">Answered from the model, read-only</text>
+<path d="M656,90 L916,90" fill="none" stroke="#a9b1ba" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="656" y="104" width="260" height="46" rx="14" fill="#f8f4ec" stroke="#1c2b3a" stroke-width="1"/>
+<text x="674" y="123" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#1c2b3a">Can an author submit</text>
+<text x="674" y="137" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#1c2b3a">after the window closes?</text>
+<rect x="656" y="162" width="260" height="120" rx="2" fill="#fffdf9" stroke="#1c2b3a" stroke-width="1"/>
+<rect x="668" y="172" width="26.6" height="17" rx="1.5" fill="#c2412a"/>
+<text x="681.3" y="184" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#fffdf9" font-weight="700" text-anchor="middle" letter-spacing="1.1">NO</text>
+<text x="706" y="184.5" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#1c2b3a" font-weight="600">Refused once the window closes.</text>
+<path d="M668,200 L904,200" fill="none" stroke="#a9b1ba" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="668" y="219" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#5d6b7a" letter-spacing="1.1">DECIDED IN</text>
+<text x="748" y="219" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#1c2b3a">Submit manuscript</text>
+<text x="668" y="239" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#5d6b7a" letter-spacing="1.1">RULE</text>
+<text x="748" y="239" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="10.5" fill="#1f5f8b">not Journal.windowOpen</text>
+<text x="668" y="259" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#5d6b7a" letter-spacing="1.1">EXAMPLE</text>
+<text x="748" y="259" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#1c2b3a">Submitting after the</text>
+<text x="748" y="272" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#1c2b3a">window closes is rejected</text>
+<rect x="28" y="310" width="292" height="268" rx="2" fill="#fffdf9" stroke="#1c2b3a" stroke-width="1.2"/>
+<text x="44" y="342" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1c2b3a" font-weight="700">Release</text>
+<text x="44" y="360" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#5d6b7a" font-style="italic">A signed snapshot, judged before the cut</text>
+<path d="M44,372 L304,372" fill="none" stroke="#a9b1ba" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="44" y="388" width="62" height="26" rx="2" fill="#fffdf9" stroke="#1c2b3a" stroke-width="1"/>
+<text x="75.0" y="405" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#1c2b3a" text-anchor="middle" letter-spacing="1.1">DRAFT</text>
+<rect x="130" y="388" width="62" height="26" rx="2" fill="#fffdf9" stroke="#1c2b3a" stroke-width="1"/>
+<text x="161.0" y="405" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#1c2b3a" text-anchor="middle" letter-spacing="1.1">READY</text>
+<path d="M106,401 L128,401" fill="none" stroke="#1c2b3a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-ink)"/>
+<rect x="216" y="388" width="88" height="26" rx="2" fill="#dce8f1" stroke="#1c2b3a" stroke-width="1.6"/>
+<text x="260.0" y="405" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#1c2b3a" text-anchor="middle" letter-spacing="1.1">RELEASE 12</text>
+<path d="M192,401 L214,401" fill="none" stroke="#1c2b3a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-ink)"/>
+<circle cx="51" cy="440" r="7" fill="#f4e8cc" stroke="#9a6b12" stroke-width="1.2"/>
+<path d="M47.8,440.2 L50.2,442.8 L54.4,437.4" fill="none" stroke="#9a6b12" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="66" y="444" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#1c2b3a">The factory can build it</text>
+<circle cx="51" cy="462" r="7" fill="#f4e8cc" stroke="#9a6b12" stroke-width="1.2"/>
+<path d="M47.8,462.2 L50.2,464.8 L54.4,459.4" fill="none" stroke="#9a6b12" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="66" y="466" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#1c2b3a">A second person approved this exact hash</text>
+<path d="M174.0,478 L174.0,496" fill="none" stroke="#1c2b3a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-ink)"/>
+<rect x="44" y="500" width="260" height="46" rx="2" fill="#fffdf9"/>
+<rect x="44" y="500" width="260" height="46" rx="2" fill="url(#hatch-ink)" stroke="#1c2b3a" stroke-width="1.1"/>
+<rect x="78" y="507" width="192" height="32" fill="#fffdf9" opacity="0.9"/>
+<text x="174.0" y="521" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#1c2b3a" text-anchor="middle" letter-spacing="1.1">BUILT UNATTENDED</text>
+<text x="174.0" y="534" font-family="Georgia, 'Times New Roman', serif" font-size="10" fill="#5d6b7a" font-style="italic" text-anchor="middle">nothing derived is stored</text>
+<text x="44" y="564" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#5d6b7a" letter-spacing="1.1">CONTENT HASH 9F2C41… · SIGNED</text>
+<rect x="334" y="310" width="292" height="268" rx="2" fill="#fffdf9" stroke="#1c2b3a" stroke-width="1.2"/>
+<text x="350" y="342" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1c2b3a" font-weight="700">See the change</text>
+<text x="350" y="360" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#5d6b7a" font-style="italic">Drawn on the pages a change touches</text>
+<path d="M350,372 L610,372" fill="none" stroke="#a9b1ba" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="385" y="398" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#5d6b7a" text-anchor="middle" letter-spacing="1.1">BEFORE</text>
+<text x="465" y="398" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#5d6b7a" text-anchor="middle" letter-spacing="1.1">AFTER</text>
+<rect x="350" y="406" width="70" height="120" rx="2" fill="#fffdf9" stroke="#1c2b3a" stroke-width="1"/>
+<path d="M350,418 L420,418" fill="none" stroke="#1c2b3a" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M360,434 L404,434" fill="none" stroke="#a9b1ba" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M360,446 L394,446" fill="none" stroke="#a9b1ba" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M360,458 L408,458" fill="none" stroke="#a9b1ba" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M360,470 L388,470" fill="none" stroke="#a9b1ba" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="430" y="406" width="70" height="120" rx="2" fill="#fffdf9" stroke="#1c2b3a" stroke-width="1"/>
+<path d="M430,418 L500,418" fill="none" stroke="#1c2b3a" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M440,434 L484,434" fill="none" stroke="#a9b1ba" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M440,446 L474,446" fill="none" stroke="#1c2b3a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M440,458 L488,458" fill="none" stroke="#a9b1ba" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M440,470 L468,470" fill="none" stroke="#a9b1ba" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="440" y="494" width="30" height="13" rx="2" fill="#1f5f8b" stroke="#1f5f8b" stroke-width="1"/>
+<rect x="434" y="439.0" width="46" height="14" rx="7" fill="none" stroke="#c2412a" stroke-width="1.3"/>
+<path d="M480,446 L510,446" fill="none" stroke="#c2412a" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="518" cy="446" r="7.5" fill="#fffdf9" stroke="#c2412a" stroke-width="1.2"/>
+<text x="518" y="449.4" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#c2412a" font-weight="700" text-anchor="middle">1</text>
+<text x="531" y="449.6" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#1c2b3a" font-weight="600">label changed</text>
+<text x="531" y="463" font-family="Georgia, 'Times New Roman', serif" font-size="10" fill="#5d6b7a" font-style="italic">a field of a view</text>
+<rect x="434" y="489.0" width="42" height="23" rx="7" fill="none" stroke="#c2412a" stroke-width="1.3"/>
+<path d="M476,500.5 L510,500.5" fill="none" stroke="#c2412a" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="518" cy="500.5" r="7.5" fill="#fffdf9" stroke="#c2412a" stroke-width="1.2"/>
+<text x="518" y="503.9" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#c2412a" font-weight="700" text-anchor="middle">2</text>
+<text x="531" y="504.1" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#1c2b3a" font-weight="600">command added</text>
+<text x="531" y="517.5" font-family="Georgia, 'Times New Roman', serif" font-size="10" fill="#5d6b7a" font-style="italic">a new slice</text>
+<text x="350" y="558" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" fill="#5d6b7a" font-style="italic">ringed on the page, and said in words</text>
+<rect x="640" y="310" width="292" height="268" rx="2" fill="#fffdf9" stroke="#1c2b3a" stroke-width="1.2"/>
+<text x="656" y="342" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1c2b3a" font-weight="700">Watch and count</text>
+<text x="656" y="360" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#5d6b7a" font-style="italic">What runs, what was derived, what it cost</text>
+<path d="M656,372 L916,372" fill="none" stroke="#a9b1ba" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="656" y="390" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#5d6b7a" letter-spacing="1.1">THE MODEL AGAINST PRODUCTION</text>
+<rect x="656.0" y="398" width="11" height="11" rx="1" fill="#5d6b7a" stroke="#5d6b7a" stroke-width="1"/>
+<rect x="669.1" y="398" width="11" height="11" rx="1" fill="#5d6b7a" stroke="#5d6b7a" stroke-width="1"/>
+<rect x="682.2" y="398" width="11" height="11" rx="1" fill="#5d6b7a" stroke="#5d6b7a" stroke-width="1"/>
+<rect x="695.3" y="398" width="11" height="11" rx="1" fill="#5d6b7a" stroke="#5d6b7a" stroke-width="1"/>
+<rect x="708.4" y="398" width="11" height="11" rx="1" fill="#5d6b7a" stroke="#5d6b7a" stroke-width="1"/>
+<rect x="721.5" y="398" width="11" height="11" rx="1" fill="#5d6b7a" stroke="#5d6b7a" stroke-width="1"/>
+<rect x="734.6" y="398" width="11" height="11" rx="1" fill="#5d6b7a" stroke="#5d6b7a" stroke-width="1"/>
+<rect x="747.7" y="398" width="11" height="11" rx="1" fill="#5d6b7a" stroke="#5d6b7a" stroke-width="1"/>
+<rect x="760.8" y="398" width="11" height="11" rx="1" fill="#5d6b7a" stroke="#5d6b7a" stroke-width="1"/>
+<rect x="773.9" y="398" width="11" height="11" rx="1" fill="#5d6b7a" stroke="#5d6b7a" stroke-width="1"/>
+<rect x="787.0" y="398" width="11" height="11" rx="1" fill="#5d6b7a" stroke="#5d6b7a" stroke-width="1"/>
+<rect x="800.1" y="398" width="11" height="11" rx="1" fill="#5d6b7a" stroke="#5d6b7a" stroke-width="1"/>
+<rect x="813.2" y="398" width="11" height="11" rx="1" fill="#5d6b7a" stroke="#5d6b7a" stroke-width="1"/>
+<rect x="826.3" y="398" width="11" height="11" rx="1" fill="#5d6b7a" stroke="#5d6b7a" stroke-width="1"/>
+<rect x="839.4" y="398" width="11" height="11" rx="1" fill="#5d6b7a" stroke="#5d6b7a" stroke-width="1"/>
+<rect x="852.5" y="398" width="11" height="11" rx="1" fill="#fffdf9" stroke="#5d6b7a" stroke-width="1"/>
+<rect x="865.6" y="398" width="11" height="11" rx="1" fill="#fffdf9" stroke="#5d6b7a" stroke-width="1"/>
+<rect x="878.7" y="398" width="11" height="11" rx="1" fill="#fffdf9" stroke="#5d6b7a" stroke-width="1"/>
+<rect x="891.8" y="398" width="11" height="11" rx="1" fill="#fffdf9" stroke="#5d6b7a" stroke-width="1"/>
+<rect x="904.9" y="398" width="11" height="11" rx="1" fill="#c2412a" stroke="#c2412a" stroke-width="1"/>
+<rect x="656" y="418" width="9" height="9" rx="1" fill="#5d6b7a" stroke="#5d6b7a" stroke-width="1"/>
+<text x="670" y="426.5" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#1c2b3a">released</text>
+<rect x="730" y="418" width="9" height="9" rx="1" fill="#fffdf9" stroke="#5d6b7a" stroke-width="1"/>
+<text x="744" y="426.5" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#1c2b3a">awaiting deploy</text>
+<rect x="840" y="418" width="9" height="9" rx="1" fill="#c2412a" stroke="#c2412a" stroke-width="1"/>
+<text x="854" y="426.5" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#c2412a">drift</text>
+<text x="656" y="452" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#5d6b7a" letter-spacing="1.1">STATEMENTS IN A RELEASE</text>
+<rect x="656" y="459" width="208" height="15" rx="1" fill="#fffdf9"/>
+<rect x="656" y="459" width="208" height="15" rx="1" fill="url(#hatch-blue)" stroke="#1f5f8b" stroke-width="1.1"/>
+<rect x="864" y="459" width="52" height="15" rx="1" fill="#f7e1da" stroke="#c2412a" stroke-width="1.1"/>
+<text x="656" y="488" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f5f8b">derived by the compiler</text>
+<text x="916" y="488" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#c2412a" text-anchor="end">written by an agent</text>
+<circle cx="663" cy="507" r="7" fill="#f4e8cc" stroke="#9a6b12" stroke-width="1.2"/>
+<path d="M659.8,507.2 L662.2,509.8 L666.4,504.4" fill="none" stroke="#9a6b12" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="678" y="510.5" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#1c2b3a">what was written clears the health line</text>
+<text x="656" y="534" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#5d6b7a" letter-spacing="1.1">AGENT COST PER FINISHED SLICE, BY WEEK</text>
+<rect x="656" y="539" width="22" height="27" rx="1" fill="#a9b1ba" stroke="#5d6b7a" stroke-width="0.8"/>
+<rect x="690" y="543" width="22" height="23" rx="1" fill="#a9b1ba" stroke="#5d6b7a" stroke-width="0.8"/>
+<rect x="724" y="542" width="22" height="24" rx="1" fill="#a9b1ba" stroke="#5d6b7a" stroke-width="0.8"/>
+<rect x="758" y="548" width="22" height="18" rx="1" fill="#a9b1ba" stroke="#5d6b7a" stroke-width="0.8"/>
+<rect x="792" y="552" width="22" height="14" rx="1" fill="#a9b1ba" stroke="#5d6b7a" stroke-width="0.8"/>
+<rect x="826" y="551" width="22" height="15" rx="1" fill="#a9b1ba" stroke="#5d6b7a" stroke-width="0.8"/>
+<rect x="860" y="555" width="22" height="11" rx="1" fill="#a9b1ba" stroke="#5d6b7a" stroke-width="0.8"/>
+<rect x="894" y="557" width="22" height="9" rx="1" fill="#1c2b3a" stroke="#5d6b7a" stroke-width="0.8"/>
+<path d="M656,566 L916,566" fill="none" stroke="#1c2b3a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

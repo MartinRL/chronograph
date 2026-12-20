@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Four specification models drawn as rings, each derived from the one inside it: the event model innermost, then the experience model, the runtime model and the operations model. The policy model is not a ring. It cuts through all four, and touches personal data in events, surfaces everyone can use, access, change and availability, and ticket resolution and incident response. This part covers the two inner rings, em and xm.">
+<defs>
+<pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16,0 L0,0 L0,16" fill="none" stroke="#e4dccb" stroke-width="0.5"/></pattern>
+<pattern id="hatch-ink" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#1c2b3a" stroke-width="1" stroke-opacity="0.38"/></pattern>
+<marker id="arrow-ink" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M2,1.5 L8,5 L2,8.5" fill="none" stroke="#1c2b3a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<pattern id="hatch-soft" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#5d6b7a" stroke-width="1" stroke-opacity="0.38"/></pattern>
+<marker id="arrow-soft" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M2,1.5 L8,5 L2,8.5" fill="none" stroke="#5d6b7a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<pattern id="hatch-faint" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#a9b1ba" stroke-width="1" stroke-opacity="0.38"/></pattern>
+<marker id="arrow-faint" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M2,1.5 L8,5 L2,8.5" fill="none" stroke="#a9b1ba" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<pattern id="hatch-blue" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#1f5f8b" stroke-width="1" stroke-opacity="0.38"/></pattern>
+<marker id="arrow-blue" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M2,1.5 L8,5 L2,8.5" fill="none" stroke="#1f5f8b" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<pattern id="hatch-green" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#2c7a66" stroke-width="1" stroke-opacity="0.38"/></pattern>
+<marker id="arrow-green" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M2,1.5 L8,5 L2,8.5" fill="none" stroke="#2c7a66" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<pattern id="hatch-gold" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#9a6b12" stroke-width="1" stroke-opacity="0.38"/></pattern>
+<marker id="arrow-gold" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M2,1.5 L8,5 L2,8.5" fill="none" stroke="#9a6b12" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<pattern id="hatch-red" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#c2412a" stroke-width="1" stroke-opacity="0.38"/></pattern>
+<marker id="arrow-red" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M2,1.5 L8,5 L2,8.5" fill="none" stroke="#c2412a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="960" height="540" rx="6" fill="#f8f4ec"/>
+<rect width="960" height="540" rx="6" fill="url(#grid)" opacity="0.55"/>
+<path d="M12,21 L12,12 L21,12" fill="none" stroke="#a9b1ba" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M948,21 L948,12 L939,12" fill="none" stroke="#a9b1ba" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12,519 L12,528 L21,528" fill="none" stroke="#a9b1ba" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M948,519 L948,528 L939,528" fill="none" stroke="#a9b1ba" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="270" cy="270" r="220" fill="#f8f4ec" stroke="#1c2b3a" stroke-width="1.2"/>
+<circle cx="270" cy="270" r="172" fill="#fffdf9" stroke="#1c2b3a" stroke-width="1.2"/>
+<circle cx="270" cy="270" r="124" fill="#dcefe8" stroke="#2c7a66" stroke-width="1.4"/>
+<circle cx="270" cy="270" r="76" fill="#dce8f1" stroke="#1f5f8b" stroke-width="1.4"/>
+<text x="270" y="76" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" fill="#1c2b3a" font-weight="700" text-anchor="middle">Operations model</text>
+<text x="270" y="90" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" fill="#5d6b7a" font-style="italic" text-anchor="middle">how a deviation from normal is answered</text>
+<text x="270" y="124" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" fill="#1c2b3a" font-weight="700" text-anchor="middle">Runtime model</text>
+<text x="270" y="138" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" fill="#5d6b7a" font-style="italic" text-anchor="middle">where it runs, and how well</text>
+<text x="270" y="172" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" fill="#2c7a66" font-weight="700" text-anchor="middle">Experience model</text>
+<text x="270" y="186" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" fill="#5d6b7a" font-style="italic" text-anchor="middle">what people and agents see</text>
+<text x="270" y="232" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" fill="#1f5f8b" font-weight="700" text-anchor="middle">Event model</text>
+<text x="270" y="247" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" fill="#5d6b7a" font-style="italic" text-anchor="middle">what the system does</text>
+<path d="M40,270 L260,270" fill="none" stroke="#a9b1ba" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14,3,2,3"/>
+<path d="M270,280 L270,500" fill="none" stroke="#a9b1ba" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14,3,2,3"/>
+<path d="M265,270 L275,270" fill="none" stroke="#5d6b7a" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M270,265 L270,275" fill="none" stroke="#5d6b7a" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M288.4,288.4 L435.5,435.5" fill="none" stroke="#5d6b7a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-soft)"/>
+<text x="444" y="448" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" fill="#5d6b7a" font-style="italic">each ring derived</text>
+<text x="444" y="462" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" fill="#5d6b7a" font-style="italic">from the one inside</text>
+<path d="M314,257 L520,232 L520,308 L314,283 Z" fill="#fffdf9" fill-opacity="0.82" stroke="#1c2b3a" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M314,257 L520,232 L520,308 L314,283 Z" fill="url(#hatch-ink)" stroke="#1c2b3a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="330" cy="270" r="9" fill="#fffdf9" stroke="#1f5f8b" stroke-width="1.3"/>
+<text x="330" y="273.6" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="10.5" fill="#1f5f8b" font-weight="700" text-anchor="middle">1</text>
+<circle cx="370" cy="270" r="9" fill="#fffdf9" stroke="#2c7a66" stroke-width="1.3"/>
+<text x="370" y="273.6" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="10.5" fill="#2c7a66" font-weight="700" text-anchor="middle">2</text>
+<circle cx="418" cy="270" r="9" fill="#fffdf9" stroke="#1c2b3a" stroke-width="1.3"/>
+<text x="418" y="273.6" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="10.5" fill="#1c2b3a" font-weight="700" text-anchor="middle">3</text>
+<circle cx="466" cy="270" r="9" fill="#fffdf9" stroke="#1c2b3a" stroke-width="1.3"/>
+<text x="466" y="273.6" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="10.5" fill="#1c2b3a" font-weight="700" text-anchor="middle">4</text>
+<text x="548" y="266" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1c2b3a" font-weight="700">Policy model</text>
+<text x="548" y="283" font-family="Georgia, 'Times New Roman', serif" font-size="11.5" fill="#5d6b7a" font-style="italic">not a ring: it cuts through all four</text>
+<text x="548" y="322" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#5d6b7a" letter-spacing="1.1">WHAT THE POLICY TOUCHES IN EACH RING</text>
+<path d="M548,330 L924,330" fill="none" stroke="#a9b1ba" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="560" cy="350" r="9" fill="#fffdf9" stroke="#1f5f8b" stroke-width="1.3"/>
+<text x="560" y="353.6" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="10.5" fill="#1f5f8b" font-weight="700" text-anchor="middle">1</text>
+<text x="580" y="351" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#1c2b3a" font-weight="600">Personal data in events</text>
+<text x="580" y="365" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" fill="#5d6b7a" font-style="italic">for example GDPR</text>
+<circle cx="560" cy="390" r="9" fill="#fffdf9" stroke="#2c7a66" stroke-width="1.3"/>
+<text x="560" y="393.6" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="10.5" fill="#2c7a66" font-weight="700" text-anchor="middle">2</text>
+<text x="580" y="391" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#1c2b3a" font-weight="600">Surfaces everyone can use</text>
+<text x="580" y="405" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" fill="#5d6b7a" font-style="italic">for example the European Accessibility Act</text>
+<circle cx="560" cy="430" r="9" fill="#fffdf9" stroke="#1c2b3a" stroke-width="1.3"/>
+<text x="560" y="433.6" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="10.5" fill="#1c2b3a" font-weight="700" text-anchor="middle">3</text>
+<text x="580" y="431" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#1c2b3a" font-weight="600">Access, change, availability</text>
+<text x="580" y="445" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" fill="#5d6b7a" font-style="italic">for example SOC 2</text>
+<circle cx="560" cy="470" r="9" fill="#fffdf9" stroke="#1c2b3a" stroke-width="1.3"/>
+<text x="560" y="473.6" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="10.5" fill="#1c2b3a" font-weight="700" text-anchor="middle">4</text>
+<text x="580" y="471" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#1c2b3a" font-weight="600">Ticket resolution, incident response</text>
+<text x="580" y="485" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" fill="#5d6b7a" font-style="italic">for example ISO 27001</text>
+<rect x="548" y="104" width="140.0" height="17" rx="1.5" fill="#c2412a"/>
+<text x="618.0" y="116" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#fffdf9" font-weight="700" text-anchor="middle" letter-spacing="1.1">THIS PART: EM AND XM</text>
+<path d="M548,121 L326.2,218.8" fill="none" stroke="#c2412a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="371.5" cy="198.8" r="3" fill="#c2412a"/>
+<circle cx="326.2" cy="218.8" r="3" fill="#c2412a"/>
+<path d="M50,512 L490,512" fill="none" stroke="#5d6b7a" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M50,508 L50,516" fill="none" stroke="#5d6b7a" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M490,508 L490,516" fill="none" stroke="#5d6b7a" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="183.0" y="505" width="174.0" height="14" fill="#f8f4ec"/>
+<text x="270.0" y="515.4" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#5d6b7a" text-anchor="middle" letter-spacing="1.1">ONE UNIFIED SPECIFICATION</text>
+</svg>

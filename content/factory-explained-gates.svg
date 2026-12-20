@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 372" role="img" aria-label="Three gates stand between a model and a release, and no person operates any of them: the business's examples run as tests, a code-health threshold that only moves up, and a kernel that checks every proof. A failure at the first two goes back to the agent, a failure at the third back to the model.">
+<defs>
+<pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16,0 L0,0 L0,16" fill="none" stroke="#e4dccb" stroke-width="0.5"/></pattern>
+<pattern id="hatch-ink" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#1c2b3a" stroke-width="1" stroke-opacity="0.38"/></pattern>
+<marker id="arrow-ink" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M2,1.5 L8,5 L2,8.5" fill="none" stroke="#1c2b3a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<pattern id="hatch-soft" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#5d6b7a" stroke-width="1" stroke-opacity="0.38"/></pattern>
+<marker id="arrow-soft" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M2,1.5 L8,5 L2,8.5" fill="none" stroke="#5d6b7a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<pattern id="hatch-faint" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#a9b1ba" stroke-width="1" stroke-opacity="0.38"/></pattern>
+<marker id="arrow-faint" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M2,1.5 L8,5 L2,8.5" fill="none" stroke="#a9b1ba" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<pattern id="hatch-blue" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#1f5f8b" stroke-width="1" stroke-opacity="0.38"/></pattern>
+<marker id="arrow-blue" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M2,1.5 L8,5 L2,8.5" fill="none" stroke="#1f5f8b" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<pattern id="hatch-green" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#2c7a66" stroke-width="1" stroke-opacity="0.38"/></pattern>
+<marker id="arrow-green" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M2,1.5 L8,5 L2,8.5" fill="none" stroke="#2c7a66" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<pattern id="hatch-gold" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#9a6b12" stroke-width="1" stroke-opacity="0.38"/></pattern>
+<marker id="arrow-gold" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M2,1.5 L8,5 L2,8.5" fill="none" stroke="#9a6b12" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<pattern id="hatch-red" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#c2412a" stroke-width="1" stroke-opacity="0.38"/></pattern>
+<marker id="arrow-red" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M2,1.5 L8,5 L2,8.5" fill="none" stroke="#c2412a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="960" height="372" rx="6" fill="#f8f4ec"/>
+<rect width="960" height="372" rx="6" fill="url(#grid)" opacity="0.55"/>
+<path d="M12,21 L12,12 L21,12" fill="none" stroke="#a9b1ba" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M948,21 L948,12 L939,12" fill="none" stroke="#a9b1ba" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12,351 L12,360 L21,360" fill="none" stroke="#a9b1ba" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M948,351 L948,360 L939,360" fill="none" stroke="#a9b1ba" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M320,48 L778,48" fill="none" stroke="#5d6b7a" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M320,44 L320,52" fill="none" stroke="#5d6b7a" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M778,44 L778,52" fill="none" stroke="#5d6b7a" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="444.35" y="41" width="209.29999999999998" height="14" fill="#f8f4ec"/>
+<text x="549.0" y="51.4" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#5d6b7a" text-anchor="middle" letter-spacing="1.1">NO PERSON OPERATES ANY OF THESE</text>
+<rect x="40" y="178" width="100" height="74" rx="2" fill="#fffdf9" stroke="#1c2b3a" stroke-width="1.4"/>
+<text x="52" y="197" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#5d6b7a" letter-spacing="1.1">A MODEL</text>
+<rect x="52" y="208" width="36" height="30" rx="2" fill="#dce8f1" stroke="#1f5f8b" stroke-width="1.2"/>
+<text x="70" y="228" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#1f5f8b" font-weight="700" text-anchor="middle">em</text>
+<rect x="92" y="208" width="36" height="30" rx="2" fill="#dcefe8" stroke="#2c7a66" stroke-width="1.2"/>
+<text x="110" y="228" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#2c7a66" font-weight="700" text-anchor="middle">xm</text>
+<rect x="168" y="178" width="116" height="74" rx="2" fill="#fffdf9" stroke="#1c2b3a" stroke-width="1.4"/>
+<text x="180" y="197" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#5d6b7a" letter-spacing="1.1">THE BUILD</text>
+<text x="180" y="219" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#1f5f8b" font-weight="600">a function</text>
+<text x="180" y="237" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#c2412a" font-weight="600">an agent</text>
+<rect x="814" y="178" width="106" height="74" rx="2" fill="#fffdf9" stroke="#1c2b3a" stroke-width="1.4"/>
+<text x="867" y="213" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#1c2b3a" font-weight="700" text-anchor="middle">A release</text>
+<text x="867" y="233" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#5d6b7a" text-anchor="middle" letter-spacing="1.1">SIGNED</text>
+<path d="M140,215 L160,215" fill="none" stroke="#1c2b3a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-ink)"/>
+<path d="M284,215 L312,215" fill="none" stroke="#1c2b3a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-ink)"/>
+<path d="M450,215 L476,215" fill="none" stroke="#1c2b3a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-ink)"/>
+<path d="M614,215 L640,215" fill="none" stroke="#1c2b3a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-ink)"/>
+<path d="M778,215 L806,215" fill="none" stroke="#1c2b3a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-ink)"/>
+<rect x="320" y="178" width="130" height="74" rx="2" fill="#f4e8cc" stroke="#9a6b12" stroke-width="1.4"/>
+<rect x="323.5" y="181.5" width="123" height="67" rx="1" fill="none" stroke="#9a6b12" stroke-width="0.7"/>
+<text x="385" y="212" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#9a6b12" font-weight="700" text-anchor="middle">The examples</text>
+<text x="385" y="232" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#9a6b12" text-anchor="middle" letter-spacing="1.1">THE MODEL'S TESTS</text>
+<text x="320" y="78" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#5d6b7a" letter-spacing="1.1">READS</text>
+<text x="320" y="95" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#1c2b3a">the business's examples,</text>
+<text x="320" y="109" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#1c2b3a">run as tests</text>
+<text x="320" y="127" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" fill="#5d6b7a" font-style="italic">one fails,</text>
+<text x="320" y="141" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" fill="#5d6b7a" font-style="italic">and there is no release</text>
+<text x="393" y="276" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#c2412a" letter-spacing="1.1">FAILS</text>
+<rect x="484" y="178" width="130" height="74" rx="2" fill="#f4e8cc" stroke="#9a6b12" stroke-width="1.4"/>
+<rect x="487.5" y="181.5" width="123" height="67" rx="1" fill="none" stroke="#9a6b12" stroke-width="0.7"/>
+<text x="549" y="212" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#9a6b12" font-weight="700" text-anchor="middle">Code health</text>
+<text x="549" y="232" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#9a6b12" text-anchor="middle" letter-spacing="1.1">A THRESHOLD</text>
+<text x="484" y="78" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#5d6b7a" letter-spacing="1.1">READS</text>
+<text x="484" y="95" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#1c2b3a">every function</text>
+<text x="484" y="109" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#1c2b3a">the build wrote</text>
+<text x="484" y="127" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" fill="#5d6b7a" font-style="italic">under the threshold,</text>
+<text x="484" y="141" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" fill="#5d6b7a" font-style="italic">there is no release.</text>
+<text x="484" y="155" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" fill="#5d6b7a" font-style="italic">It only moves up</text>
+<text x="557" y="276" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#c2412a" letter-spacing="1.1">FAILS</text>
+<rect x="648" y="178" width="130" height="74" rx="2" fill="#f4e8cc" stroke="#9a6b12" stroke-width="1.4"/>
+<rect x="651.5" y="181.5" width="123" height="67" rx="1" fill="none" stroke="#9a6b12" stroke-width="0.7"/>
+<text x="713" y="212" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#9a6b12" font-weight="700" text-anchor="middle">Proof</text>
+<text x="713" y="232" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#9a6b12" text-anchor="middle" letter-spacing="1.1">A KERNEL</text>
+<text x="648" y="78" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#5d6b7a" letter-spacing="1.1">READS</text>
+<text x="648" y="95" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#1c2b3a">every proof, of the model</text>
+<text x="648" y="109" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#1c2b3a">and of the translator</text>
+<text x="648" y="127" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" fill="#5d6b7a" font-style="italic">no unproven step,</text>
+<text x="648" y="141" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" fill="#5d6b7a" font-style="italic">nothing on trust</text>
+<text x="721" y="276" font-family="'IBM Plex Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#c2412a" letter-spacing="1.1">FAILS</text>
+<path d="M606,84 L606,146" fill="none" stroke="#a9b1ba" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M602,84 L610,84" fill="none" stroke="#a9b1ba" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M602,94 L610,94" fill="none" stroke="#a9b1ba" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M602,104 L610,104" fill="none" stroke="#a9b1ba" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M602,114 L610,114" fill="none" stroke="#a9b1ba" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M602,124 L610,124" fill="none" stroke="#a9b1ba" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M602,134 L610,134" fill="none" stroke="#a9b1ba" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M602,144 L610,144" fill="none" stroke="#a9b1ba" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M598,116 L614,116" fill="none" stroke="#9a6b12" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M622,116 L622,90" fill="none" stroke="#9a6b12" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-gold)"/>
+<path d="M385,252 L385,300" fill="none" stroke="#c2412a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,4"/>
+<path d="M549,252 L549,300 L226,300 L226,257" fill="none" stroke="#c2412a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,4" marker-end="url(#arrow-red)"/>
+<path d="M713,252 L713,334 L90,334 L90,257" fill="none" stroke="#c2412a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,4" marker-end="url(#arrow-red)"/>
+<rect x="250" y="292" width="112" height="16" fill="#f8f4ec"/>
+<text x="306" y="304" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" fill="#c2412a" font-style="italic" text-anchor="middle">back to the agent</text>
+<rect x="344" y="326" width="112" height="16" fill="#f8f4ec"/>
+<text x="400" y="338" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" fill="#c2412a" font-style="italic" text-anchor="middle">back to the model</text>
+</svg>
