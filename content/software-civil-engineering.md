@@ -9,7 +9,7 @@ updated: 2026-12-04
 
 ## From Craft to Discipline: Why Agentic AI Demands the Professionalization of Software Production
 
-<small>*Updated 2026-12-04: the four specification layers of the original are now five models.*</small>
+<small>*Updated Dec 04, 2026: the four specification layers of the original are now five models.*</small>
 
 ---
 

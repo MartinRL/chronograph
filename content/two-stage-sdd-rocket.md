@@ -10,7 +10,7 @@ published: https://chronograph.rosenlidholm.se/two-stage-sdd-rocket
 
 # The Two-Stage Rocket Fills the Hole the Thought-Leaders Identified
 
-<small>*Updated 2026-12-13: stage two now says plainly that the agent decides nothing; the decisions are made in the spec.*</small>
+<small>*Updated Dec 13, 2026: stage two now says plainly that the agent decides nothing; the decisions are made in the spec.*</small>
 
 ![The two-stage rocket: stage one carries the structure, stage two carries the residual](two-stage_rocket_sdd.jpeg)
 
@@ -123,7 +123,7 @@ The spec is the product. The generator writes the structure. The agent writes wh
 \[1\] SE Radio 732: Jason Gorman on the Effective Use of AI for Software Development.
 \[2\] SE Radio 730: Birgitta Böckeler on Harness Engineering for AI Agents.
 \[3\] Lex Fridman Podcast #501: DHH on the Future of Programming, AI, Agentic Engineering, Vibe Coding and Linux.
-\[4\] Dexter Horthy, [Why Software Factories Fail](https://github.com/humanlayer/advanced-context-engineering-for-coding-agents/blob/main/wsff.md), 2026-07-25, and [High Leverage Ep. 12: The Limits of Lights-Out Coding](https://www.heavybit.com/library/podcasts/high-leverage/ep-12-the-limits-of-lights-out-coding-with-dexter-horthy), with Joe Ruscio, Heavybit, 2026-08-05.
-\[5\] Birgitta Böckeler, [Understanding Spec-Driven-Development: Kiro, spec-kit, and Tessl](https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html), martinfowler.com, 2025-10-15.
-\[6\] Colin Eberhardt, [Putting Spec Kit Through Its Paces: Radical Idea or Reinvented Waterfall?](https://blog.scottlogic.com/2025/11/26/putting-spec-kit-through-its-paces-radical-idea-or-reinvented-waterfall.html), Scott Logic, 2025-11-26.
+\[4\] Dexter Horthy, [Why Software Factories Fail](https://github.com/humanlayer/advanced-context-engineering-for-coding-agents/blob/main/wsff.md), Jul 25, 2026, and [High Leverage Ep. 12: The Limits of Lights-Out Coding](https://www.heavybit.com/library/podcasts/high-leverage/ep-12-the-limits-of-lights-out-coding-with-dexter-horthy), with Joe Ruscio, Heavybit, Aug 05, 2026.
+\[5\] Birgitta Böckeler, [Understanding Spec-Driven-Development: Kiro, spec-kit, and Tessl](https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html), martinfowler.com, Oct 15, 2025.
+\[6\] Colin Eberhardt, [Putting Spec Kit Through Its Paces: Radical Idea or Reinvented Waterfall?](https://blog.scottlogic.com/2025/11/26/putting-spec-kit-through-its-paces-radical-idea-or-reinvented-waterfall.html), Scott Logic, Nov 26, 2025.
 \[7\] Armando Solar-Lezama, Liviu Tancau, Rastislav Bodik, Sanjit Seshia and Vijay Saraswat, [Combinatorial Sketching for Finite Programs](https://doi.org/10.1145/1168857.1168907), ASPLOS 2006.
