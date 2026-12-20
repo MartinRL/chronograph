@@ -1,6 +1,5 @@
 @use "./base.scss";
-
-// put your custom CSS here!
+@use "./variables.scss" as *;
 
 // A plain markdown blockquote (quotation, thesis, lede) is set apart as a tinted
 // panel. Callouts keep their own styling.
@@ -10,4 +9,80 @@ blockquote:not(.callout) {
   border-left-width: 4px;
   border-radius: 0 5px 5px 0;
   background-color: var(--highlight);
+}
+
+// Page layout: the top bar replaces the left sidebar. One reading column with the
+// table of contents beside it on wide screens; the front page takes the full width.
+.page > #quartz-body {
+  --aside: 18rem;
+  --colgap: 3rem;
+  grid-template-columns: minmax(0, 46rem) var(--aside);
+  grid-template-areas:
+    "grid-center grid-sidebar-right"
+    "grid-footer grid-sidebar-right";
+  column-gap: var(--colgap);
+  justify-content: center;
+  padding: 0 1rem;
+
+  @media all and not ($desktop) {
+    --aside: 0rem;
+    --colgap: 0rem;
+    grid-template-columns: minmax(0, 46rem);
+    grid-template-areas:
+      "grid-center"
+      "grid-sidebar-right"
+      "grid-footer";
+  }
+
+  &:has(.landing) {
+    --aside: 0rem;
+    --colgap: 0rem;
+    grid-template-columns: minmax(0, 64rem);
+    grid-template-areas:
+      "grid-center"
+      "grid-footer";
+
+    & .sidebar.right,
+    & .center > hr {
+      display: none;
+    }
+  }
+
+  & .sidebar.left {
+    display: none;
+  }
+
+  & .center {
+    grid-area: grid-center;
+  }
+
+  & .page-header {
+    margin: 1.25rem 0 0 0;
+  }
+
+  & footer {
+    margin-top: 2rem;
+    padding-top: 0.5rem;
+    border-top: 1px solid var(--lightgray);
+  }
+
+  @media all and ($desktop) {
+    & .sidebar.right {
+      padding: 7rem 0 2rem 0;
+    }
+
+    // the top bar spans the reading column and the table of contents
+    & .page-header > header {
+      width: calc(100% + var(--aside) + var(--colgap));
+    }
+  }
+}
+
+// Folder listings: every digest brief carries the same tags, so the tag column is noise.
+li.section-li > .section {
+  grid-template-columns: fit-content(8em) 1fr;
+
+  & > .tags {
+    display: none;
+  }
 }

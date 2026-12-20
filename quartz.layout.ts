@@ -1,45 +1,38 @@
 import { PageLayout, SharedLayout } from "./quartz/cfg"
 import * as Component from "./quartz/components"
+import { QuartzComponentProps } from "./quartz/components/types"
 
-// NOTE: This function is serialized via .toString() and rebuilt in the browser
-// with `new Function(...)`, so it must be self-contained — no references to
-// outer-scope variables (they will be undefined at runtime in the explorer).
-const explorerSortFn = (
-  a: { slugSegment: string; displayName: string; isFolder: boolean },
-  b: { slugSegment: string; displayName: string; isFolder: boolean },
-) => {
-  // Pin "Software Civil Engineering" above "Daily D4 Digest"
-  if (a.slugSegment === "software-civil-engineering") return -1
-  if (b.slugSegment === "software-civil-engineering") return 1
-
-  // Folders before files
-  if (a.isFolder !== b.isFolder) return a.isFolder ? -1 : 1
-
-  // Date-named entries (YYYY-MM-DD files, YYYY-MM month folders) sort in
-  // reverse chronological order. Match against slugSegment (the filename)
-  // rather than displayName (which is the frontmatter title and may be
-  // prefixed, e.g. "Daily D4 Digest — 2026-05-15").
-  const isoDateRegex = /^\d{4}-\d{2}(-\d{2})?$/
-  if (isoDateRegex.test(a.slugSegment) && isoDateRegex.test(b.slugSegment)) {
-    return b.slugSegment.localeCompare(a.slugSegment)
-  }
-
-  // Default: alphabetical
-  return a.displayName.localeCompare(b.displayName, undefined, {
-    numeric: true,
-    sensitivity: "base",
-  })
+const author = {
+  name: "Martin Rosén-Lidholm",
+  portrait: "/static/mrl-portrait-small.jpg",
+  linkedin: "https://www.linkedin.com/in/martin-rosen-lidholm/",
 }
+
+const notFrontPage = (page: QuartzComponentProps) => page.fileData.slug !== "index"
 
 // components shared across all pages
 export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
-  header: [],
+  header: [
+    Component.TopNav({
+      links: {
+        Essays: "/#essays",
+        "Reading paths": "/#reading-paths",
+        "Daily Digest": "/#digest",
+        About: "/cv",
+      },
+    }),
+    Component.Search(),
+    Component.Darkmode(),
+  ],
   afterBody: [Component.Lightbox()],
   footer: Component.Footer({
+    name: author.name,
     links: {
-      GitHub: "https://github.com/jackyzha0/quartz",
-      "Discord Community": "https://discord.gg/cRFFHYye7t",
+      CV: "/cv",
+      Cases: "/cases",
+      LinkedIn: author.linkedin,
+      RSS: "/index.xml",
     },
   }),
 }
@@ -47,64 +40,61 @@ export const sharedPageComponents: SharedLayout = {
 // components for pages that display a single page (e.g. a single note)
 export const defaultContentPageLayout: PageLayout = {
   beforeBody: [
+    // The front page. It renders on `index` only and lists every root-level essay
+    // by date. Curation lives here: the featured essay and the reading paths.
+    // An essay gets a thumbnail when quartz/static/thumbs/<slug>.jpg exists.
+    Component.Landing({
+      author,
+      featured: "software-civil-engineering",
+      featuredLabel: "Start here · the thesis",
+      exclude: ["index", "cv", "cases"],
+      paths: [
+        {
+          title: "The discipline",
+          blurb:
+            "The case for software as an engineering discipline, and a reply to its sharpest objection.",
+          slugs: ["software-civil-engineering", "steel-is-sampled-too"],
+        },
+        {
+          title: "From spec to running code",
+          blurb: "How a specification becomes the product, one layer at a time.",
+          slugs: ["the-spec-is-the-product", "the-screens-left-the-repo", "two-stage-sdd-rocket"],
+        },
+        {
+          title: "Running the factory",
+          blurb: "What the factory is for, who decides in it, and what it is not.",
+          slugs: [
+            "sustained-output-is-the-job",
+            "the-outcome-domain-model-applied-to-the-factory",
+            "who-decides-in-the-factory",
+            "a-workshop-is-not-a-factory",
+          ],
+        },
+      ],
+    }),
     Component.ConditionalRender({
       component: Component.Breadcrumbs(),
-      condition: (page) => page.fileData.slug !== "index",
+      condition: notFrontPage,
     }),
-    Component.ArticleTitle(),
+    Component.ConditionalRender({
+      component: Component.ArticleTitle(),
+      condition: notFrontPage,
+    }),
     Component.ContentMeta(),
     Component.AuthorInfo({
-      name: "Martin Rosén-Lidholm",
-      portraitPath: "/static/mrl-portrait.jpg",
-      linkedinUrl: "https://www.linkedin.com/in/martin-rosen-lidholm/",
+      name: author.name,
+      portraitPath: author.portrait,
+      linkedinUrl: author.linkedin,
     }),
     Component.TagList(),
   ],
-  left: [
-    Component.DesktopOnly(Component.PageTitle()),
-    Component.Flex({
-      components: [
-        {
-          Component: Component.Search(),
-          grow: true,
-        },
-        { Component: Component.Darkmode() },
-        { Component: Component.ReaderMode() },
-      ],
-    }),
-    Component.Explorer({
-      sortFn: explorerSortFn,
-      // Deep-link-only pages: hidden from the sidebar tree, still reachable
-      // via direct URL and search. Serialized via .toString() like sortFn,
-      // so it must stay self-contained.
-      filterFn: (node) => !["tags", "cv", "cases"].includes(node.slugSegment),
-    }),
-    Component.DesktopOnly(Component.Graph()),
-  ],
+  left: [],
   right: [Component.DesktopOnly(Component.TableOfContents()), Component.Backlinks()],
 }
 
 // components for pages that display lists of pages  (e.g. tags or folders)
 export const defaultListPageLayout: PageLayout = {
   beforeBody: [Component.Breadcrumbs(), Component.ArticleTitle(), Component.ContentMeta()],
-  left: [
-    Component.DesktopOnly(Component.PageTitle()),
-    Component.Flex({
-      components: [
-        {
-          Component: Component.Search(),
-          grow: true,
-        },
-        { Component: Component.Darkmode() },
-      ],
-    }),
-    Component.Explorer({
-      sortFn: explorerSortFn,
-      // Deep-link-only pages: hidden from the sidebar tree, still reachable
-      // via direct URL and search. Serialized via .toString() like sortFn,
-      // so it must stay self-contained.
-      filterFn: (node) => !["tags", "cv", "cases"].includes(node.slugSegment),
-    }),
-  ],
+  left: [],
   right: [],
 }

@@ -25,10 +25,14 @@ import Flex from "./Flex"
 import ConditionalRender from "./ConditionalRender"
 import Lightbox from "./Lightbox"
 import AuthorInfo from "./AuthorInfo"
+import Landing from "./Landing"
+import TopNav from "./TopNav"
 
 export {
   ArticleTitle,
   AuthorInfo,
+  Landing,
+  TopNav,
   Content,
   TagContent,
   FolderContent,

@@ -129,3 +129,10 @@ Output: `content/digest/YYYY-MM-DD.md`
 - Prompts live in `Config/prompts/` as `.md` files — edit freely
 - `.slnx` solution format (not `.sln`)
 - Output is Obsidian-flavored Markdown (frontmatter, callouts, wikilinks)
+
+## Front Page and Navigation
+
+- The front page is `quartz/components/Landing.tsx`, rendered on `index` only. It lists every root-level essay newest first, the reading paths, and the five latest digest briefs with links to the month archives. `content/index.md` only carries the title and the lede (its `description`).
+- Curation lives in `quartz.layout.ts`: the featured essay, the reading paths, and `exclude` for root pages that are not essays (`cv`, `cases`).
+- An essay shows a thumbnail when `quartz/static/thumbs/<slug>.jpg` exists (16:9, about 640px wide). No file, no thumbnail.
+- `TopNav` in the shared header replaces the Explorer sidebar and the Graph. The grid overrides that remove the left column are in `quartz/styles/custom.scss`.
