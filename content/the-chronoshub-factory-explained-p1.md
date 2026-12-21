@@ -2,7 +2,7 @@
 title: "AI Raises the Level of Abstraction Only With a New Kind of Compiler and Interpreter"
 description: "The ChronosHub factory explained, part 1. Programming moves up a level when a small language, a deterministic translator and a place to work exist together. Our factory has that twice: the event model, compiled in two passes, for what a system does, and the experience model, interpreted and bound at build time, for what people see, with no front-end code in any product. Code health and proof are built into the build."
 created: 2026-12-17
-updated: 2026-12-20
+updated: 2026-12-21
 status: published
 venue: chronograph, linkedin
 published: https://chronograph.rosenlidholm.se/the-chronoshub-factory-explained-p1
@@ -11,12 +11,6 @@ published: https://chronograph.rosenlidholm.se/the-chronoshub-factory-explained-
 # AI Raises the Level of Abstraction Only With a New Kind of Compiler and Interpreter
 
 ![A two-storey building in cutaway. Upstairs a team works at an event model board and a board of page wireframes. Two machines pass through the floor: a press that turns out identical tiles on a conveyor, and a projector that casts pages onto a monitor, a phone and a terminal. Downstairs there is nobody, only an empty desk](factory-explained-hero.jpeg)
-
-*The ChronosHub factory explained, part 1. This part is about programming one level up: the event model (em) for the domain logic and its two-pass compiler, the experience model (xm) and its interpreter, the code health and the proofs that are built into both, and the studio where the work is done.*
-
-![The modelling studio is the one place of work. Under it stand two models: em, which is compiled in two passes, and xm, which is interpreted, bound at build or run at request, with no front-end code in a product. Both are defined in Lean. Three gates, examples, code health and proof, stand before the running system with its five surfaces and its record of business facts, and production reports back to the studio](factory-explained-toolchain.svg)
-
-*Two models, two translators, three gates, one studio. em is compiled in two passes and xm is interpreted, both stand on one definition in Lean, and nothing between a model and the running system is kept as a file.*
 
 > [!abstract] TL;DR
 > We are told that AI raises the level of abstraction of software engineering. It can, but not by turning English into code. A level is raised when three things exist together: a small, closed language at the new level, a deterministic translator to the level below, and a place to work in which nobody needs the level below.
@@ -75,19 +69,19 @@ So the question for anyone who wants AI to raise the level is not which model to
 
 This is what work looks like in the factory.
 
-The people who know the business, a product manager, a designer, and engineers sit in front of one model. They add a slice: an author submits a manuscript. They say which facts are recorded and where each value comes from, when the submission is refused, and what the author sees afterwards. They write the examples in the business's own words. The model is checked while they talk. When the slice is ready they mark it, and a release is cut.
+The people who know the business sit with a product manager, a designer and engineers in front of one model. They add a slice: an author submits a manuscript. They say which facts are recorded and where each value comes from, when the submission is refused, and what the author sees afterwards. They write the examples in the business's own words. The model is checked while they talk. When the slice is ready they mark it, and a release is cut.
 
 Nobody writes a controller, a handler, a migration, a test class, a component or a page. Nobody reviews a pull request of generated code, because there is none: the build derives the system from the model and keeps nothing in between. What reaches production is what the model says, with every example passing, every line that was written scored for health, and the properties of the model proved.
 
-What they get back is feedback at the level they work on, while they work. A field with no origin is marked the moment it is drawn, not found in a review a week later. A change to what people see is shown as the page before and the page after. Beside the two pictures it is listed element by element: this command moved, this field was added, this label changed. The picture is for the eye. The list is for the decision.
+It is an ordinary dream. It is what a C# programmer already has with respect to IL. We moved it up one level, to where the business is.
+
+What the room gets back is feedback at the level it works on, while it works. A field with no origin is marked the moment it is drawn, not found in a review a week later. A change to what people see is shown as the page before and the page after. Beside the two pictures it is listed element by element: this command moved, this field was added, this label changed.
 
 ![A page before and after a change to the experience model, side by side, with three changes ringed and numbered on both pictures, and beside them the same three changes listed element by element: a command moved, a field was added, a label changed](factory-explained-diff.svg)
 
 *A change to what people see, in the team's own editor: the page before and after with each change ringed, and the same changes listed element by element.*
 
 This is Chad Fowler's argument in [SaaS Isn't Dead. Sameness Is.](https://chadfowler.com/regenerative-software/3mtu6c5wsvc2n/) turned on our own tools. His point is that ten thousand companies no longer need to use the same application. The same holds one floor down: ten thousand engineering teams no longer need the same editor. Visual Studio, Rider, Figma and Figma Make are built for everyone's code and everyone's screens. We have neither code nor screens to edit, so we built editors for what we do have, which is two models. It is vertical integration of the toolchain, from the language through the translator to the place of work, and each of the three can be as small as it is because we own the other two.
-
-It is an ordinary dream. It is what a C# programmer already has with respect to IL. We moved it up one level, to where the business is.
 
 It takes two languages, because a system gives two kinds of answer. What it does must be the same every time. What people and agents see should keep getting better. The first is compiled. The second is interpreted.
 
@@ -119,17 +113,36 @@ Submit manuscript:
 
 Three properties make this a programming language for domain logic, and not a diagram format.
 
-**A rule is stated once, in a closed language.** A refusal says when it applies, in a rule language of a dozen words: equals, is among, is absent, at least, every, and, or, not. That is enough for nearly every guard an information system has, and small enough that a machine can read a rule, check it and translate it. It is also the sentence the business would say: submissions are refused when the window is closed.
+**A rule is stated once, in a closed language.** A refusal says when it applies, in a rule language of a handful of words: equals, is among, is absent, at least, every, and, or, not. That is enough for nearly every guard an information system has, and small enough that a machine can read a rule, check it and translate it. It is also the sentence the business would say: submissions are refused when the window is closed.
 
 **The examples are the tests.** Every slice carries its own examples, written as Given, When, Then. A rule says it for every case. An example shows one case to the people who own the rule, and tests both the rule and the compiler. An example is good at checking a rule and poor at carrying one, so em has a place for each. An example that contradicts its rule is an error in the model, found while you type.
 
 **Information is complete.** This is the property of Event Modeling I value most, and Dymitruk's rule for it is one sentence: "All information has to have an origin and a destination." In em it is not a workshop habit but a rule of the language. Every field says where its value comes from, and a field that is copied names the field it is copied from. A view that shows a due date no event carries is an error, reported before anything is built. Completeness is to a model what type checking is to a program. Dozens of such rules reject a faulty model, and each rejection names the rule and the reason.
 
-What em leaves out matters as much. It is not Turing complete and it does not say how. It says which facts are recorded, what causes them, who reads them and what must be refused. That is the whole of the domain logic, and none of the plumbing.
+em is not Turing complete and it does not say how. It says which facts are recorded, what causes them, who reads them and what must be refused: the whole of the domain logic, and none of the plumbing.
 
 ## xm: what people see, as a language
 
 **xm, the experience model, says what people and agents see and do.** Who sees which view and which command, in what order of importance, with what friction, landing where, under which name. It records judgment as data and never as geometry: it has no words for coordinates, containers or breakpoints. It refers to em and em never refers back, and a reference to something em does not hold is an error. The reasoning is in [The Screens Left the Repo](https://chronograph.rosenlidholm.se/the-screens-left-the-repo).
+
+One page, for the author of the slice above:
+
+```yaml
+Manuscript:
+  for: [Author]
+  compose:
+    - v: Manuscript
+      fields:
+        primary: [title, status]
+        secondary: [journal, submittedAt]
+        on-demand: [manuscriptId]
+    - c: Submit manuscript
+      prominence: primary
+      confirm: true
+      then: Submissions
+```
+
+It says who the page is for, which view of em it shows, which fields matter most, which command it offers, that the command asks before it acts, and where the author lands afterwards. It says nothing of pixels, columns, breakpoints or components.
 
 ## Both are defined once, in Lean
 
@@ -148,7 +161,7 @@ Much of it is the compiler from the textbook.
 - **Errors in the source's terms.** A faulty model is rejected as a model, with the rule it breaks.
 - **Output nobody stores.** The derived code exists only inside the build. Nobody commits object files either.
 
-What is new is the source, the target and the second pass.
+What is new is the source, the target, and what each of the two passes does.
 
 **The source is a model of a business, not a program.** The compiler's input is the timeline of slices, with their rules and examples.
 
@@ -183,17 +196,17 @@ It is the oldest move in the stack. Nobody generates rendering code per page fro
 
 ![One product of two models and no front-end code, and one interpreter that can run at two moments: at every request, or once when the release is built, after which the browser only signs in, asks and shows](factory-explained-binding.svg)
 
-*One product, one interpreter, two moments. Bound at request, the interpreter runs every time and keeps nothing. Bound at build, it runs once, and the browser is left to sign in, ask and show. The product holds no front-end code either way.*
+*One product, one interpreter, two moments. Bound at request, the interpreter runs every time and keeps nothing. Bound at build, it runs once, and the browser is left to sign in, ask and show.*
 
 It is the same interpreter both times. Specialise an interpreter to one program and what you hold is a compiled program: Yoshihiko Futamura wrote that down in 1971. The stack you work in already does it. A Minimal API route is a table that ASP.NET interprets when the app starts, and under Native AOT a source generator emits the same delegates at build time instead. Nobody rewrites a handler. A deployment property picks the moment.
 
 Binding at build also gives back what an interpreter usually gives up. An interpreter's failures are runtime failures. Bound at build, they are build failures: a page that cannot be drawn, a link to a page that does not exist, or a view with no address behind it stops the build and names itself. And the rule of the whole factory still holds. What the build binds exists only inside the build, like object files. Nobody stores it, so nothing can drift from the model.
 
-Five things are new against the browser.
+Five more things are new against the browser.
 
 **Most of a page is drafted, not written.** A function in Lean drafts every page from em and a short brief. The brief says whom the page is for, what its address takes, and which views and commands it holds. Everything else is a question with one answer, given by one function: where a command sits and how much it stands out, which fields a list shows and in what order, when a thing is drawn, what a form asks. Those functions are the house style, written down as rules instead of as a style guide. On the forty pages of one product, the drafts say about nine tenths of what the pages written by people say. People write the brief, and the places where a page should depart from the draft.
 
-**The design rules are held like axioms.** Each rule has a name, and three theorems are proved of the set. The drafter follows all of them, so they do not contradict each other. Any drafter that follows all of them writes the same page, so they leave no choice open. And none follows from the others, so none can be dropped. Design principles as a set of axioms, and the generation of a page as a theorem.
+**The design rules are held like axioms.** Each rule has a name, and three theorems are proved of the set. The drafter follows all of them, so they do not contradict each other. Any drafter that follows all of them writes the same page, so they leave no choice open. And none follows from the others, so none can be dropped.
 
 **No dead ends, by proof.** A model can pass every rule of its language and still leave a person stuck: a page nothing leads to, a link that cannot open its page because it gives it too little, a command that can never be sent. A checker finds each of these, and a theorem says what an application it passes is free of. Every page can be reached, every link gives its page what it needs, and every command can be sent.
 
@@ -212,9 +225,13 @@ The two verbs are not a matter of taste. Each fits one kind of answer.
 | em | Compiled | Equality: the result is exactly a function of the model | What must be the same every time: what the system does | The checker is complete. Pass one is total, covering and stable. A guard refuses exactly when its rule holds |
 | xm | Interpreted, per request or bound at build | Conformance: the result stays within what the model allows | What should keep improving: what people see | The design rules agree, decide and are independent. An application the checker passes has no dead ends |
 
+![The modelling studio is the one place of work. Under it stand two models: em, which is compiled in two passes, and xm, which is interpreted, bound at build or run at request, with no front-end code in a product. Both are defined in Lean. Three gates, examples, code health and proof, stand before the running system with its five surfaces and its record of business facts, and production reports back to the studio](factory-explained-toolchain.svg)
+
+*Two models, two translators, three gates, one studio. em is compiled in two passes and xm is interpreted, both stand on one definition in Lean, and nothing between a model and the running system is kept as a file.*
+
 ## Quality is built in
 
-At the old level, quality is inspected in. Someone reviews the code, someone keeps the test suite alive, someone reads the report of a static analyser and decides which findings to ignore this sprint. One level up, quality is a property of the build. There are three gates, and no person operates any of them. And there are no sprints in a factory, but a continuous flow.
+At the old level, quality is inspected in. Someone reviews the code, someone keeps the test suite alive, someone reads the report of a static analyser and decides which findings to ignore this sprint. One level up, quality is a property of the build. There are three gates, and no person operates any of them.
 
 ![Three gates stand between a model and a release, and no person operates any of them: the business's examples run as tests, a code-health threshold that only moves up, and a kernel that checks every proof. A failure at the first two goes back to the agent, a failure at the third back to the model](factory-explained-gates.svg)
 
@@ -228,7 +245,7 @@ The business's examples are the tests. They are derived by pass one, they run on
 
 The second pass writes code, and code that passes its tests can still be a tangle. So every function the build writes is scored for health, a measure of how hard code is to understand and to change (we use CodeScene's). The build has a threshold. Under it there is no release: the agent gets the finding back and works until the body clears it. The threshold only ever moves up.
 
-Why hold code to that standard when nobody is meant to read it? For the reason Godbolt keeps a working knowledge of the level beneath him. The level below is not a place of work, but it is a place you can visit. The day you do, to chase the one bug, it reads like code a careful colleague wrote. An agent, like a person, also makes fewer mistakes in code that is easy to follow, so the gate pays for itself at the next build.
+Why hold code to that standard when nobody is meant to read it? For the reason Godbolt keeps a working knowledge of the level beneath him. The level below is not a place of work, but it is a place you can visit. The day you do, to chase the one bug, it reads like code a careful colleague wrote. The agent that writes the next body needs it as much. Adam Tornhill, who founded CodeScene: "Coding via agents requires more rigor, more structure, more code quality, not less."
 
 ### Proof
 
@@ -238,19 +255,36 @@ GCC, the JVM and the CLR earned their trust by mileage: decades of use by millio
 
 Proof used to be out of reach for a team like ours. Martin Kleppmann's baseline is the seL4 kernel, where 8,700 lines of C took "20 person-years and 200,000 lines of Isabelle code". In December 2025 he predicted that AI "will bring formal verification, which for decades has been a bit of a fringe pursuit, into the software engineering mainstream". His reason is the one that matters here: a hallucinated proof does no harm, because "the proof checker will reject any invalid proof".
 
-Read that sentence as an engineer who has to decide where to let a language model work. Almost everything a model writes needs a reviewer, and the review is the bottleneck. A proof does not. It passes the kernel or it fails, in seconds, and no opinion is involved. **A proof is the one thing a language model writes that nobody has to review.** So that is where our agents do their heaviest work: not on the path from a model to a running system, where we want functions, but on the proofs that those functions are right. We do not ask the language model to be the compiler. We ask it to prove things about the compiler.
+Read that sentence as an engineer who has to decide where to let a language model work. Almost everything a model writes needs a reviewer, and the review is the bottleneck. A proof does not. It passes the kernel or it fails, in seconds, and no opinion is involved. **A proof is the one thing a language model writes that nobody has to review.** So that is where our agents do their heaviest work. We do not ask the language model to be the compiler. We ask it to prove things about the compiler.
 
-The cost is small. One of our engineers, working with an agent, modelled the experience language in Lean in under two weeks, including one full rewrite when the language changed version: about fourteen thousand lines and about three hundred theorems.
+The cost is small. One of our engineers, working with an agent, modelled the experience language in Lean in under two weeks, including one full rewrite when the language changed version: about fourteen thousand lines and about three hundred theorems. What they say is in the table under One of each.
 
-What the theorems say:
+Proof also finds things. "Complete by construction" was a sentence in our specification, and stating it as a theorem is how we found out what it had to mean. To state it we had to define what having an origin is: something a person typed, a handler generated, another system supplied, or the caller's own identity. The definition handed us a counterexample at once: four fields that copy each other in a ring. The view takes a title from the event, the screen takes it from the view, the command from the screen and the event from the command. Nobody types that title and nothing generates it. Every rule accepted the model, because each rule checked one hop and none asked where the hops end. The checker got one more rule, and the theorem holds. Its proof is a page of Lean.
 
-- **A checked model is complete.** In any model the checker passes, every copied field traces back to an origin: something a person typed, a handler generated, another system supplied, or the caller's own identity.
-- **A checked application has no dead ends.** Every page can be reached and every command can be sent.
-- **Pass one is total, covering and stable.** Every valid model can be translated. Everything in the model has its piece of the output, and nothing in the output lacks a source in the model. The output depends on what a model says, not on how it is written.
-- **A guard is its rule.** The emitted guard refuses exactly when the rule in the model holds.
-- **The design rules agree, decide and are independent.**
+The definition and the theorem, as the kernel reads them:
 
-Proof also finds things. "Complete by construction" was a sentence in our specification, and stating it as a theorem is how we found out what it had to mean. To state it we had to define what having an origin is, and the definition handed us a counterexample at once: four fields that copy each other in a ring. The view takes a title from the event, the screen takes it from the view, the command from the screen and the event from the command. Nobody types that title and nothing generates it. Every rule accepted the model, because each rule checked one hop and none asked where the hops end. The checker got one more rule, and the theorem holds. Its proof is a page of Lean.
+```lean
+/-- A model, as far as lineage goes: which fields are origins, and which fields each field says it is copied from. -/
+structure Lineage (F : Type) where
+  origin : F → Bool
+  copies : F → List F
+
+/-- A field is grounded: it is an origin, or it copies a grounded field. -/
+inductive Grounded (m : Lineage F) : F → Prop where
+  | origin {f : F} (h : m.origin f = true) : Grounded m f
+  | copy {f g : F} (hg : g ∈ m.copies f) (h : Grounded m g) : Grounded m f
+
+/-- A model the check says nothing of: every one of its fields is grounded. -/
+theorem ungrounded_nil {m : Lineage F} {fs : List F} (h : m.ungrounded fs = []) :
+    ∀ f ∈ fs, Grounded m f := by
+  intro f hf
+  simp only [Lineage.ungrounded, List.filter_eq_nil_iff] at h
+  have := h f hf
+  simp only [Bool.not_eq_true', Bool.not_eq_false, List.contains_iff_mem] at this
+  exact reach_grounded m fs _ f this
+```
+
+A ring is not grounded for a reason that needs no rule: a grounded field is reached in finitely many steps from an origin, and a ring has no first step.
 
 Nobody reads the proofs either. The kernel does. For that to be safe, three rules hold, and they are rules of the build, not of good intentions.
 
@@ -278,11 +312,11 @@ Code that is never stored cannot be opened in an editor. So every question about
 
 **Ask.** Anyone can ask the model a question in plain words: can an author submit after the window closes? The answer is a verdict (yes, no, partly, or the model doesn't say), the slices where it is decided, the rule that decides it and the examples that show it. The agent that answers can only read. This is AI used on the level we raised to: business rules and user journeys can be asked about, because they are stated somewhere a machine can read.
 
-**Release.** A slice is marked ready, and ready slices are gathered into a release. Before the release is cut, the factory judges whether it can build it, and a second person approves the exact content hash. The cut is a signed snapshot of the model. A build run takes it and runs unattended.
+**Release.** A slice is marked ready, and ready slices are gathered into a release. Before the release is cut, the factory judges whether it can build it, and a second person approves the exact content hash. The cut is a signed snapshot of the model. A build run takes it and runs unattended. There are no sprints in a factory, but a continuous flow: a slice ships when it is ready.
 
-**See the change.** A change to a model is shown on the pages it touches, the version before beside the version after, with what was added, changed or removed ringed on the page, and the model change behind each ring in words. It was built for people who read neither language.
+**See the change.** A change to a model is shown on the pages it touches, as described above. It was built for people who read neither language.
 
-**Watch and count.** The studio holds the desired state, which is the model. Production reports what it actually serves after every rollout. The studio compares the two for each slice and says: released, awaiting deploy, or drift. It also counts. Every release reports how many statements the compiler derived, how many were written, and the health of what was written. Every agent session reports, for each slice, whether it went green, how many failed runs came first and why, and what it cost in tokens and money. So the cost of a finished slice is a chart, by week, by compiler version and by language model, and every unattended run has a budget. Token spend is a real worry for many companies. Here the financial operations of the build come with the workbench.
+**Watch and count.** The studio holds the desired state, which is the model. Production reports what it actually serves after every rollout. The studio compares the two for each slice and says: released, awaiting deploy, or drift. It also counts. Every release reports how many statements the compiler derived, how many were written, and the health of what was written. Every agent session reports, for each slice, whether it went green, how many failed runs came first and why, and what it cost in tokens and money. So the cost of a finished slice is a chart, by week, by compiler version and by language model, and every unattended run has a budget. The financial operations of the build come with the workbench.
 
 Three more things about the studio matter to the argument.
 
@@ -292,12 +326,8 @@ Three more things about the studio matter to the argument.
 
 ## What the raise buys
 
-- **A change to the business is a change to the model.** It is made by the people who own the rule, checked as they make it, and shown to them on the pages it touches before it ships.
 - **The whole portfolio improves at once.** A better compiler improves every backend at its next build. A better renderer improves every screen. A security fix in the architecture is one change, in one place.
 - **The architecture stops being a life sentence.** The target is a back end of the compiler. Moving every product to a new one is a compiler project, not a rewrite of each product.
-- **Speed is a build setting.** The same pages are interpreted per request in a small deployment and bound at build in a large one. No product changes a line, because no product has a line of front end to change.
-- **The cost is known.** Four fifths of a backend costs no tokens at all. The rest has a price per slice, on a chart.
-- **The language model works where it is strong and cannot do harm.** It writes proofs a kernel checks, bodies that three gates hold, and answers about a model it can only read.
 - **People work where no machine can stand in for them.** They decide what the business wants, in a language the business can read.
 
 ## Where it stops
@@ -317,9 +347,11 @@ em and xm are two of five. A system can also work on the drawing board and fail 
 
 *Four models as rings, each derived from the one inside it. The policy model is not a ring: it cuts through all four. This part covers the two inner rings.*
 
-Part 2 takes the runtime model: where the container image goes, and how well it has to run there.
+This was part 1 of The ChronosHub factory explained. Part 2 takes the runtime model: where the container image goes, and how well it has to run there.
 
-So, when did you last read the assembly? The honest answer is the measure of a raise, and it is the measure we hold ourselves to. For the structure of our backends the level below is no longer a place of work, because there is no file to open. For the screens there never was one. For the decisions it is a place where a function works, and then an agent, under the model's rules, its examples, a health threshold and a kernel. The raise is finished the day someone asks one of our engineers when they last read the C#, and they have to think about it.
+So, when did you last read the assembly? The honest answer is the measure of a raise. For the structure of our backends the level below is no longer a place of work, because there is no file to open. For the screens there never was one. For the decisions it is a place where a function works, and then an agent, under the model's rules, its examples, a health threshold and a kernel.
+
+AI did raise the level here, and not by turning English into code. It made a compiler, an interpreter and their proofs cheap enough for a small team to build, and it writes the little that a function cannot. The raise is finished the day someone asks one of our engineers when they last read the C#, and they have to think about it.
 
 ## Earlier pieces on the factory
 
@@ -337,6 +369,7 @@ So, when did you last read the assembly? The honest answer is the measure of a r
 - John Backus, [The History of FORTRAN I, II, and III](https://www.softwarepreservation.org/projects/FORTRAN/paper/p25-backus.pdf), and IBM's [history of Fortran](https://www.ibm.com/history/fortran).
 - Martin Fowler, [Language Workbenches: The Killer-App for Domain Specific Languages?](https://www.martinfowler.com/articles/languageWorkbench.html), 2005.
 - Chad Fowler, [SaaS Isn't Dead. Sameness Is.](https://chadfowler.com/regenerative-software/3mtu6c5wsvc2n/), The Phoenix Architecture.
+- Adam Tornhill, [Agentic AI Coding: Best Practice Patterns for Speed with Quality](https://codescene.com/blog/agentic-ai-coding-best-practice-patterns-for-speed-with-quality), CodeScene, 2025.
 - Adam Dymitruk, [Event Modeling: What is it?](https://eventmodeling.org/posts/what-is-event-modeling/), 2019-06-23.
 - [Lean](https://lean-lang.org/), the programming language and proof assistant.
 - Yoshihiko Futamura, Partial Evaluation of Computation Process: An Approach to a Compiler-Compiler, 1971.
